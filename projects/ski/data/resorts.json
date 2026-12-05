@@ -1,0 +1,72 @@
+[
+  {
+    "id": "stevens",
+    "name": "Stevens Pass",
+    "region": "WA · US-2",
+    "lat": 47.746,
+    "lon": -121.089,
+    "elevation": 1500,
+    "web": "https://www.stevenspass.com/",
+    "report": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
+    "status": "Closed",
+    "note": "Opening delayed pending more snow.",
+    "source": "https://www.stevenspass.com/",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "summit",
+    "name": "Summit at Snoqualmie",
+    "region": "WA · I-90",
+    "lat": 47.422,
+    "lon": -121.416,
+    "elevation": 1100,
+    "web": "https://www.summitatsnoqualmie.com/",
+    "report": "https://www.summitatsnoqualmie.com/mountain-report",
+    "status": "Summit West closed",
+    "note": "Summit West scheduled closed; check other areas separately.",
+    "source": "https://www.summitatsnoqualmie.com/hours?location=summitWest",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "mission",
+    "name": "Mission Ridge",
+    "region": "WA · Wenatchee",
+    "lat": 47.292,
+    "lon": -120.399,
+    "elevation": 1700,
+    "web": "https://www.missionridge.com/",
+    "report": "https://www.missionridge.com/weather-updates/",
+    "status": "Last reported limited",
+    "note": "Dec 4 report: three chairs scheduled, early-season terrain.",
+    "source": "https://www.missionridge.com/news/12-4-26-conditions-report/",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "whistler",
+    "name": "Whistler Blackcomb",
+    "region": "BC · Canada",
+    "lat": 50.08,
+    "lon": -122.94,
+    "elevation": 1600,
+    "web": "https://www.whistlerblackcomb.com/",
+    "report": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+    "status": "Open",
+    "note": "Winter season underway; early-season terrain.",
+    "source": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx?tc_1=2",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "crystal",
+    "name": "Crystal Mountain",
+    "region": "WA · Mount Rainier",
+    "lat": 46.935,
+    "lon": -121.48,
+    "elevation": 1700,
+    "web": "https://www.crystalmountainresort.com/",
+    "report": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+    "status": "Limited operations",
+    "note": "Dec 5: Green Valley access planned via gondola.",
+    "source": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+    "checked": "2026-12-05"
+  }
+]
