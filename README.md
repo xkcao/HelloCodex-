@@ -11,7 +11,8 @@ HelloCodex is a GitHub Pages repository containing independent static web projec
 ├── .github/workflows/
 ├── projects/
 │   ├── soccer/
-│   └── college-statistics/
+│   ├── college-statistics/
+│   └── ski/
 └── README.md
 ```
 
@@ -35,6 +36,12 @@ The 100-school set is a practical inclusion set rather than an official or displ
 
 Path: `/projects/college-statistics/`
 
+### Ski Dashboard
+
+Five Pacific Northwest ski resorts with live five-day model forecasts from Open-Meteo, dated operating reports, and official resort links. No API keys or backend required.
+
+Path: `/projects/ski/`
+
 ## Adding a project
 
 1. Create a folder under `projects/`.
@@ -52,5 +59,6 @@ GitHub Pages serves the repository root as the site root:
 - `/` → HelloCodex project portal
 - `/projects/soccer/` → Soccer Dashboard
 - `/projects/college-statistics/` → College Statistics
+- `/projects/ski/` → Ski Dashboard
 
 No continuously running backend server is required. GitHub Actions validates soccer snapshots and may update other static project data when appropriate.
