@@ -19,11 +19,11 @@
     "metrics": {
       "date": "2026-12-04",
       "source": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
-      "lifts": null,
-      "trails": null,
+      "lifts": 0,
+      "trails": 0,
       "baseIn": 24,
       "snow24In": 3,
-      "location": "Resort snow report"
+      "location": "Dec 4 resort snow report; ski area closed"
     }
   },
   {
@@ -46,11 +46,11 @@
     "metrics": {
       "date": "2026-12-03",
       "source": "https://www.summitatsnoqualmie.com/mountain-report",
-      "lifts": null,
-      "trails": null,
+      "lifts": 0,
+      "trails": 0,
       "baseIn": 0,
       "snow24In": 0,
-      "location": "Summit West"
+      "location": "Summit West only; closed"
     }
   },
   {
@@ -71,13 +71,13 @@
     "cam": "https://www.missionridge.com/mission-ridge-app/",
     "camLabel": "Webcams (resort app)",
     "metrics": {
-      "date": null,
-      "source": "https://www.missionridge.com/weather-updates/",
-      "lifts": null,
-      "trails": null,
-      "baseIn": null,
-      "snow24In": null,
-      "location": null
+      "date": "2026-12-04",
+      "source": "https://www.onthesnow.com/washington/mission-ridge/skireport",
+      "lifts": 4,
+      "trails": 19,
+      "baseIn": 18,
+      "snow24In": 4,
+      "location": "Mid-mountain; OnTheSnow resort report (daily snowfall)"
     }
   },
   {
@@ -98,13 +98,14 @@
     "cam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "camLabel": "Webcams",
     "metrics": {
-      "date": null,
-      "source": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
-      "lifts": null,
-      "trails": null,
-      "baseIn": null,
-      "snow24In": null,
-      "location": null
+      "date": "2026-12-05",
+      "source": "https://www.onthesnow.com/canada/whistler-blackcomb/skireport",
+      "lifts": 12,
+      "trails": 69,
+      "baseIn": 41,
+      "snow24In": 0,
+      "location": "Summit; OnTheSnow resort report; 24h snowfall from SnowWay Dec 5",
+      "snowSource": "https://snowway.app/resorts/whistler-blackcomb"
     },
     "snowReport": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
   },
@@ -126,13 +127,13 @@
     "cam": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
     "camLabel": "Webcams",
     "metrics": {
-      "date": null,
-      "source": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-      "lifts": null,
-      "trails": null,
-      "baseIn": null,
-      "snow24In": null,
-      "location": null
+      "date": "2026-12-04",
+      "source": "https://www.onthesnow.com/washington/crystal-mountain-wa/skireport",
+      "lifts": 1,
+      "trails": 4,
+      "baseIn": 5,
+      "snow24In": 0,
+      "location": "Base area; OnTheSnow resort report (daily snowfall)"
     }
   }
 ]
