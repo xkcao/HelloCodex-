@@ -11,7 +11,20 @@
     "status": "Closed",
     "note": "Opening delayed pending more snow.",
     "source": "https://www.stevenspass.com/",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "road": "https://wsdot.com/travel/real-time/mountainpasses/10",
+    "roadLabel": "US-2 pass",
+    "cam": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+    "camLabel": "Webcams",
+    "metrics": {
+      "date": "2026-12-04",
+      "source": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
+      "lifts": null,
+      "trails": null,
+      "baseIn": 24,
+      "snow24In": 3,
+      "location": "Resort snow report"
+    }
   },
   {
     "id": "summit",
@@ -25,7 +38,20 @@
     "status": "Summit West closed",
     "note": "Summit West scheduled closed; check other areas separately.",
     "source": "https://www.summitatsnoqualmie.com/hours?location=summitWest",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "road": "https://wsdot.com/travel/real-time/mountainpasses/Snoqualmie",
+    "roadLabel": "I-90 pass",
+    "cam": "https://www.summitatsnoqualmie.com/mountain-report",
+    "camLabel": "Webcams",
+    "metrics": {
+      "date": "2026-12-03",
+      "source": "https://www.summitatsnoqualmie.com/mountain-report",
+      "lifts": null,
+      "trails": null,
+      "baseIn": 0,
+      "snow24In": 0,
+      "location": "Summit West"
+    }
   },
   {
     "id": "mission",
@@ -36,10 +62,23 @@
     "elevation": 1700,
     "web": "https://www.missionridge.com/",
     "report": "https://www.missionridge.com/weather-updates/",
-    "status": "Last reported limited",
-    "note": "Dec 4 report: three chairs scheduled, early-season terrain.",
-    "source": "https://www.missionridge.com/news/12-4-26-conditions-report/",
-    "checked": "2026-12-05"
+    "status": "Limited operations planned",
+    "note": "Dec 5–6 schedule: three chairs planned, 9am–4pm.",
+    "source": "https://www.missionridge.com/operating-schedule/",
+    "checked": "2026-12-05",
+    "road": "https://wsdot.com/travel/real-time/mountain-pass-reports",
+    "roadLabel": "WA mountain passes",
+    "cam": "https://www.missionridge.com/mission-ridge-app/",
+    "camLabel": "Webcams (resort app)",
+    "metrics": {
+      "date": null,
+      "source": "https://www.missionridge.com/weather-updates/",
+      "lifts": null,
+      "trails": null,
+      "baseIn": null,
+      "snow24In": null,
+      "location": null
+    }
   },
   {
     "id": "whistler",
@@ -53,7 +92,21 @@
     "status": "Open",
     "note": "Winter season underway; early-season terrain.",
     "source": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx?tc_1=2",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "road": "https://www.drivebc.ca/delays",
+    "roadLabel": "BC highway delays",
+    "cam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+    "camLabel": "Webcams",
+    "metrics": {
+      "date": null,
+      "source": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+      "lifts": null,
+      "trails": null,
+      "baseIn": null,
+      "snow24In": null,
+      "location": null
+    },
+    "snowReport": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
   },
   {
     "id": "crystal",
@@ -67,6 +120,19 @@
     "status": "Limited operations",
     "note": "Dec 5: Green Valley access planned via gondola.",
     "source": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "road": "https://wsdot.com/travel/real-time/mountain-pass-reports/road/410",
+    "roadLabel": "SR-410 conditions",
+    "cam": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+    "camLabel": "Webcams",
+    "metrics": {
+      "date": null,
+      "source": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+      "lifts": null,
+      "trails": null,
+      "baseIn": null,
+      "snow24In": null,
+      "location": null
+    }
   }
 ]
