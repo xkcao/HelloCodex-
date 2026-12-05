@@ -1,10 +1,12 @@
 # Ski Dashboard
 
-Five resorts in Washington and British Columbia. Static GitHub Pages, no paid services, keys, dependencies or scheduled Actions.
+Five resorts in Washington and British Columbia. Static GitHub Pages, no paid services, API keys, dependencies or scheduled GitHub Actions.
 
-- Weather: fetched on page load or Refresh weather from Open-Meteo's free non-commercial forecast API. Five days including today, temperatures in °F, snowfall in inches, gusts in mph. Coordinates and elevations are approximate mountain forecast points, not official resort measurements. Missing values are shown as dashes.
-- Operations: dated, manually/ChatGPT-verified snapshots in `data/resorts.json`. Update each resort's status, note, checked date (Pacific YYYY-MM-DD) and source after checking official reports. After the date passes, the badge switches to Check current status. No resort HTML scraping or inference from weather.
-- Links: official home and mountain report, plus the source of each dated snapshot.
-- Add a resort by adding an entry to the JSON array. Keep status, note and source honest; use Unknown when evidence is missing. 
+- Weather: Open-Meteo free non-commercial API, fetched on page load or Refresh weather. Five displayed days (eight fetched to cover the next full weekend); temperatures °F, snowfall inches, gusts mph. Forecast points are approximate on-mountain elevations, not resort measurements.
+- Comparison: ranks model snowfall totals for today plus two/four following days, or the upcoming Saturday and Sunday. Missing days make the total unavailable; no ski quality or opening inference.
+- Operations: dated verified snapshots in `data/resorts.json`. Status, note, checked date (Pacific YYYY-MM-DD), source. Old status badges expire after the checked day. Scheduled operations must be labeled planned.
+- Measurements: `metrics` holds report date, source, location, lifts/trails actually open (number or null), baseIn/snow24In (inches or null). Never substitute scheduled lifts or modeled snowfall for observed values. Report dates are independent of status check dates. Missing values appear as dashes.
+- Links: official resort, mountain report, webcams, road conditions (WSDOT or DriveBC). Mission Ridge webcam link is the official app page; road link covers WA passes rather than local access road.
+- Add resorts as JSON entries; keep the same fields. To refresh operations, verify official sources and update only the JSON, leaving unknown values null. Never advance a measurement date without dated evidence.
 
-Run locally with any static HTTP server from the repository root. No build step. Never treat forecasts as operational or road-safety guarantees.
+Run locally via a static HTTP server. No build step. Confirm official road and resort conditions before travel.
