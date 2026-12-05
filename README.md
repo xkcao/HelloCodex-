@@ -21,7 +21,7 @@ Each project keeps its own HTML, CSS, JavaScript, data, scripts and documentatio
 
 ### Soccer Dashboard
 
-A lightweight European soccer dashboard with automatically refreshed completed results and calculated standings, plus dated scorer and assist snapshots. A daily GitHub Action validates all five leagues and updates the static data without an API account, token or repository secret.
+A lightweight European soccer dashboard with weekly ChatGPT-assisted and on-demand refreshes of verified results, standings, scorers and assists. Public sources may change; GitHub Actions validates the static snapshot without fetching data or requiring API keys.
 
 Path: `/projects/soccer/`
 
@@ -53,4 +53,4 @@ GitHub Pages serves the repository root as the site root:
 - `/projects/soccer/` → Soccer Dashboard
 - `/projects/college-statistics/` → College Statistics
 
-No continuously running backend server is required. Scheduled GitHub Actions may update static project data when appropriate.
+No continuously running backend server is required. GitHub Actions validates soccer snapshots and may update other static project data when appropriate.

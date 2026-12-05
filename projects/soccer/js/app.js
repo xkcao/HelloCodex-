@@ -95,7 +95,7 @@ function renderStandings(league) {
     .join("");
 
   standings.innerHTML = `
-    <h2>Calculated standings <span class="pill">Top ${league.standings.length} shown</span></h2>
+    <h2>League standings <span class="pill">Top ${league.standings.length} shown</span></h2>
     <table class="standings-table">
       <thead>
         <tr>
