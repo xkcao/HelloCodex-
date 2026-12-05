@@ -38,7 +38,7 @@ Path: `/projects/college-statistics/`
 
 ### Ski Dashboard
 
-Five Pacific Northwest ski resorts with live five-day model forecasts from Open-Meteo, dated operating reports, and official resort links. No API keys or backend required.
+Five Pacific Northwest ski resorts with live five-day model forecasts from Open-Meteo, dated operating and snow reports, snowfall comparisons, webcam and official road-condition links. No API keys or backend required.
 
 Path: `/projects/ski/`
 
