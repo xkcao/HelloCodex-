@@ -704,14 +704,6 @@
     "description": null
   },
   {
-    "major_id": "cip4-5002",
-    "name": "Crafts/Craft Design, Folk Art and Artisanry.",
-    "category": "College Scorecard field of study",
-    "cip_code": "5002",
-    "stem": null,
-    "description": null
-  },
-  {
     "major_id": "cip4-4301",
     "name": "Criminal Justice and Corrections.",
     "category": "College Scorecard field of study",
@@ -928,10 +920,18 @@
     "description": null
   },
   {
-    "major_id": "cip4-1444",
-    "name": "Engineering Chemistry.",
+    "major_id": "cip4-1504",
+    "name": "Electromechanical Technologies/Technicians.",
     "category": "College Scorecard field of study",
-    "cip_code": "1444",
+    "cip_code": "1504",
+    "stem": null,
+    "description": null
+  },
+  {
+    "major_id": "cip4-1448",
+    "name": "Energy Systems Engineering.",
+    "category": "College Scorecard field of study",
+    "cip_code": "1448",
     "stem": null,
     "description": null
   },
@@ -1208,6 +1208,14 @@
     "description": null
   },
   {
+    "major_id": "cip4-3042",
+    "name": "Geoarcheaology.",
+    "category": "College Scorecard field of study",
+    "cip_code": "3042",
+    "stem": null,
+    "description": null
+  },
+  {
     "major_id": "cip4-4507",
     "name": "Geography and Cartography.",
     "category": "College Scorecard field of study",
@@ -1300,14 +1308,6 @@
     "name": "Health/Medical Preparatory Programs.",
     "category": "College Scorecard field of study",
     "cip_code": "5111",
-    "stem": null,
-    "description": null
-  },
-  {
-    "major_id": "cip4-5302",
-    "name": "High School/Secondary Certificate Programs.",
-    "category": "College Scorecard field of study",
-    "cip_code": "5302",
     "stem": null,
     "description": null
   },
@@ -1588,6 +1588,14 @@
     "name": "Linguistics and Anthropology.",
     "category": "College Scorecard field of study",
     "cip_code": "3047",
+    "stem": null,
+    "description": null
+  },
+  {
+    "major_id": "cip4-3048",
+    "name": "Linguistics and Computer Science.",
+    "category": "College Scorecard field of study",
+    "cip_code": "3048",
     "stem": null,
     "description": null
   },
@@ -2356,6 +2364,14 @@
     "name": "Statistics.",
     "category": "College Scorecard field of study",
     "cip_code": "2705",
+    "stem": null,
+    "description": null
+  },
+  {
+    "major_id": "cip4-1311",
+    "name": "Student Counseling and Personnel Services.",
+    "category": "College Scorecard field of study",
+    "cip_code": "1311",
     "stem": null,
     "description": null
   },

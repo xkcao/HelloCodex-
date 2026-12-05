@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.2.1",
   "status": "Real federal data",
   "current_year": 2026,
   "countries": [
     "US"
   ],
-  "generated_at": "2026-08-30",
+  "generated_at": "2026-12-05",
   "source": "College Scorecard",
   "scope": "100-university bachelor's-degree coverage set",
   "notes": "Earnings are approximate indicators from College Scorecard. The displayed university earnings summary is derived from available bachelor's-program values. Tuition shown is in-state tuition when available. Missing values are left blank. The university set is a coverage set, not a displayed ranking."

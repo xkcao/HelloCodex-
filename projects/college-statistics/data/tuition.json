@@ -1,140 +1,147 @@
 [
   {
     "university_id": "us-ipeds-100858",
-    "tuition": 12890,
+    "tuition": 13318,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110422",
-    "tuition": 13596,
+    "tuition": 15039,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110583",
-    "tuition": 7350,
+    "tuition": 8338,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110635",
-    "tuition": 16347,
+    "tuition": 17198,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110644",
-    "tuition": 16774,
+    "tuition": 17346,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110653",
-    "tuition": 15722,
+    "tuition": 16235,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110662",
-    "tuition": 15203,
+    "tuition": 15729,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110680",
-    "tuition": 16758,
+    "tuition": 17337,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-110705",
-    "tuition": 16414,
+    "tuition": 16989,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-117946",
-    "tuition": 62357,
+    "tuition": 65857,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-122409",
-    "tuition": 8728,
+    "tuition": 9180,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-122931",
-    "tuition": 61293,
+    "tuition": 63513,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-123961",
-    "tuition": 72097,
+    "tuition": 75162,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "tuition": 0,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-129242",
-    "tuition": 58350,
+    "tuition": 60810,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-130697",
-    "tuition": 70342,
+    "tuition": 73128,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-130794",
-    "tuition": 67250,
+    "tuition": 69900,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-130934",
-    "tuition": 10670,
+    "tuition": 11214,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-131469",
-    "tuition": 67710,
+    "tuition": 70170,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-131496",
-    "tuition": 68017,
+    "tuition": 71338,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-131520",
-    "tuition": 35810,
+    "tuition": 38936,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -169,7 +176,7 @@
   },
   {
     "university_id": "us-ipeds-135726",
-    "tuition": 62616,
+    "tuition": 65430,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -183,35 +190,35 @@
   },
   {
     "university_id": "us-ipeds-137847",
-    "tuition": 34408,
+    "tuition": 35744,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-139658",
-    "tuition": 64280,
+    "tuition": 68056,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-139755",
-    "tuition": 12058,
+    "tuition": 12008,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-139959",
-    "tuition": 11450,
+    "tuition": 11492,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-141060",
-    "tuition": 31556,
+    "tuition": 32470,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -225,231 +232,238 @@
   },
   {
     "university_id": "us-ipeds-144050",
-    "tuition": 70662,
+    "tuition": 73962,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-145637",
-    "tuition": 16004,
+    "tuition": 16354,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-147767",
-    "tuition": 68322,
+    "tuition": 70589,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-152080",
-    "tuition": 65025,
+    "tuition": 67607,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-159009",
-    "tuition": 7683,
+    "tuition": 7783,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-160621",
-    "tuition": 9922,
+    "tuition": 9958,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-160755",
-    "tuition": 68678,
+    "tuition": 71998,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-162928",
-    "tuition": 65230,
+    "tuition": 67170,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-163286",
-    "tuition": 11809,
+    "tuition": 12290,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164155",
+    "tuition": 0,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-164739",
-    "tuition": 61000,
+    "tuition": 63390,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-164748",
-    "tuition": 52040,
+    "tuition": 54000,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-164924",
-    "tuition": 70702,
+    "tuition": 73508,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-164988",
-    "tuition": 68102,
+    "tuition": 71372,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-165015",
-    "tuition": 68080,
+    "tuition": 70957,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-165662",
-    "tuition": 57056,
+    "tuition": 59044,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-166027",
-    "tuition": 61676,
+    "tuition": 64796,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-166124",
-    "tuition": 64500,
+    "tuition": 68090,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-166683",
-    "tuition": 62396,
+    "tuition": 64730,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-167358",
-    "tuition": 66162,
+    "tuition": 69289,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-168148",
-    "tuition": 70704,
+    "tuition": 73616,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-170976",
-    "tuition": 17736,
+    "tuition": 18346,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-174844",
-    "tuition": 59760,
+    "tuition": 62700,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-179867",
-    "tuition": 65790,
+    "tuition": 69594,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-182670",
-    "tuition": 68268,
+    "tuition": 71525,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-186131",
-    "tuition": 62688,
+    "tuition": 65510,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-186867",
-    "tuition": 63462,
+    "tuition": 65606,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-189097",
-    "tuition": 69888,
+    "tuition": 73033,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-190099",
-    "tuition": 70306,
+    "tuition": 73646,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-190150",
-    "tuition": 71845,
+    "tuition": 74180,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-190415",
-    "tuition": 69314,
+    "tuition": 72270,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-190512",
-    "tuition": 7464,
+    "tuition": 7462,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-193900",
-    "tuition": 62796,
+    "tuition": 65622,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-195030",
-    "tuition": 67080,
+    "tuition": 70306,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -470,14 +484,21 @@
   },
   {
     "university_id": "us-ipeds-196413",
-    "tuition": 65528,
+    "tuition": 68429,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-197036",
+    "tuition": 0,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-198419",
-    "tuition": 68758,
+    "tuition": 72795,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -491,84 +512,84 @@
   },
   {
     "university_id": "us-ipeds-199120",
-    "tuition": 8994,
+    "tuition": 9095,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-199193",
-    "tuition": 8799,
+    "tuition": 8815,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-199847",
-    "tuition": 67642,
+    "tuition": 70332,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-201645",
-    "tuition": 66608,
+    "tuition": 69270,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-211291",
-    "tuition": 67812,
+    "tuition": 70576,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-211440",
-    "tuition": 66246,
+    "tuition": 68776,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-213543",
-    "tuition": 64980,
+    "tuition": 67920,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-215062",
-    "tuition": 68686,
+    "tuition": 71236,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-216597",
-    "tuition": 67776,
+    "tuition": 70826,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-217156",
-    "tuition": 71412,
+    "tuition": 74650,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-217402",
-    "tuition": 63550,
+    "tuition": 65960,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-217882",
-    "tuition": 15554,
+    "tuition": 15854,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -582,77 +603,77 @@
   },
   {
     "university_id": "us-ipeds-221999",
-    "tuition": 67498,
+    "tuition": 71226,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-223232",
-    "tuition": 58100,
+    "tuition": 63620,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-226152",
-    "tuition": 7894,
+    "tuition": 7893,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-227757",
-    "tuition": 64144,
+    "tuition": 67857,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-228778",
-    "tuition": 11688,
+    "tuition": 11656,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-228875",
-    "tuition": 61740,
+    "tuition": 63590,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-231624",
-    "tuition": 25914,
+    "tuition": 26456,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-231651",
-    "tuition": 21650,
+    "tuition": 22740,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-234076",
-    "tuition": 21803,
+    "tuition": 22431,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-236948",
-    "tuition": 12973,
+    "tuition": 13406,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
   },
   {
     "university_id": "us-ipeds-240444",
-    "tuition": 11603,
+    "tuition": 12166,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"
@@ -666,7 +687,7 @@
   },
   {
     "university_id": "us-ipeds-243744",
-    "tuition": 65910,
+    "tuition": 68544,
     "currency": "USD",
     "residency": "in_state",
     "source": "College Scorecard"

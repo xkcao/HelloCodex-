@@ -113,6 +113,14 @@
   },
   {
     "university_id": "us-ipeds-100858",
+    "major_id": "cip4-0406",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
     "major_id": "cip4-0901",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -146,6 +154,14 @@
   {
     "university_id": "us-ipeds-100858",
     "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
+    "major_id": "cip4-1110",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -250,6 +266,14 @@
   {
     "university_id": "us-ipeds-100858",
     "major_id": "cip4-1435",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
+    "major_id": "cip4-1436",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -433,6 +457,14 @@
   },
   {
     "university_id": "us-ipeds-100858",
+    "major_id": "cip4-3044",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
     "major_id": "cip4-3801",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -521,6 +553,14 @@
   },
   {
     "university_id": "us-ipeds-100858",
+    "major_id": "cip4-4509",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
     "major_id": "cip4-4510",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -594,6 +634,22 @@
   {
     "university_id": "us-ipeds-100858",
     "major_id": "cip4-5110",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
+    "major_id": "cip4-5120",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-100858",
+    "major_id": "cip4-5122",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -849,14 +905,6 @@
   },
   {
     "university_id": "us-ipeds-110422",
-    "major_id": "cip4-1101",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110422",
     "major_id": "cip4-1107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -874,14 +922,6 @@
   {
     "university_id": "us-ipeds-110422",
     "major_id": "cip4-1313",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110422",
-    "major_id": "cip4-1401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -1009,6 +1049,14 @@
   },
   {
     "university_id": "us-ipeds-110422",
+    "major_id": "cip4-1515",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110422",
     "major_id": "cip4-1601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -1018,14 +1066,6 @@
   {
     "university_id": "us-ipeds-110422",
     "major_id": "cip4-1609",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110422",
-    "major_id": "cip4-1905",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -1089,6 +1129,14 @@
   },
   {
     "university_id": "us-ipeds-110422",
+    "major_id": "cip4-2613",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110422",
     "major_id": "cip4-2701",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -1130,14 +1178,6 @@
   {
     "university_id": "us-ipeds-110422",
     "major_id": "cip4-3101",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110422",
-    "major_id": "cip4-3103",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -1273,14 +1313,6 @@
   },
   {
     "university_id": "us-ipeds-110422",
-    "major_id": "cip4-5201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110422",
     "major_id": "cip4-5202",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -1361,6 +1393,14 @@
   },
   {
     "university_id": "us-ipeds-110583",
+    "major_id": "cip4-1101",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110583",
     "major_id": "cip4-1107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -1426,6 +1466,14 @@
   {
     "university_id": "us-ipeds-110583",
     "major_id": "cip4-1410",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110583",
+    "major_id": "cip4-1414",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -1530,6 +1578,14 @@
   {
     "university_id": "us-ipeds-110583",
     "major_id": "cip4-1901",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110583",
+    "major_id": "cip4-1904",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -1873,6 +1929,14 @@
   },
   {
     "university_id": "us-ipeds-110583",
+    "major_id": "cip4-5123",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110583",
     "major_id": "cip4-5131",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -1938,14 +2002,6 @@
   {
     "university_id": "us-ipeds-110583",
     "major_id": "cip4-5210",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110583",
-    "major_id": "cip4-5212",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -2953,14 +3009,6 @@
   },
   {
     "university_id": "us-ipeds-110644",
-    "major_id": "cip4-2401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110644",
     "major_id": "cip4-2601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -3057,6 +3105,14 @@
   },
   {
     "university_id": "us-ipeds-110644",
+    "major_id": "cip4-2699",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110644",
     "major_id": "cip4-2701",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -3121,6 +3177,14 @@
   },
   {
     "university_id": "us-ipeds-110644",
+    "major_id": "cip4-3070",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110644",
     "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -3138,14 +3202,6 @@
   {
     "university_id": "us-ipeds-110644",
     "major_id": "cip4-3802",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110644",
-    "major_id": "cip4-4001",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -3218,14 +3274,6 @@
   {
     "university_id": "us-ipeds-110644",
     "major_id": "cip4-4499",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-110644",
-    "major_id": "cip4-4501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -5369,6 +5417,14 @@
   },
   {
     "university_id": "us-ipeds-110705",
+    "major_id": "cip4-3070",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-110705",
     "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -5897,14 +5953,6 @@
   },
   {
     "university_id": "us-ipeds-117946",
-    "major_id": "cip4-5212",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-117946",
     "major_id": "cip4-5213",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -6002,6 +6050,14 @@
   {
     "university_id": "us-ipeds-122409",
     "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-122409",
+    "major_id": "cip4-1310",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -6553,6 +6609,14 @@
   },
   {
     "university_id": "us-ipeds-122409",
+    "major_id": "cip4-5220",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-122409",
     "major_id": "cip4-5401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -6578,6 +6642,14 @@
   {
     "university_id": "us-ipeds-122931",
     "major_id": "cip4-0901",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-122931",
+    "major_id": "cip4-1101",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -6937,14 +7009,6 @@
   },
   {
     "university_id": "us-ipeds-123961",
-    "major_id": "cip4-0403",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-123961",
     "major_id": "cip4-0409",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -6993,7 +7057,23 @@
   },
   {
     "university_id": "us-ipeds-123961",
+    "major_id": "cip4-0907",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-123961",
     "major_id": "cip4-0909",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-123961",
+    "major_id": "cip4-1003",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7018,14 +7098,6 @@
   {
     "university_id": "us-ipeds-123961",
     "major_id": "cip4-1108",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-123961",
-    "major_id": "cip4-1301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7162,6 +7234,14 @@
   {
     "university_id": "us-ipeds-123961",
     "major_id": "cip4-1612",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-123961",
+    "major_id": "cip4-2202",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7473,14 +7553,6 @@
   },
   {
     "university_id": "us-ipeds-123961",
-    "major_id": "cip4-4901",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-123961",
     "major_id": "cip4-5001",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -7554,6 +7626,14 @@
   {
     "university_id": "us-ipeds-123961",
     "major_id": "cip4-5106",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-123961",
+    "major_id": "cip4-5120",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7641,14 +7721,6 @@
   },
   {
     "university_id": "us-ipeds-128328",
-    "major_id": "cip4-1110",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
     "major_id": "cip4-1401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -7673,22 +7745,6 @@
   },
   {
     "university_id": "us-ipeds-128328",
-    "major_id": "cip4-1409",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
-    "major_id": "cip4-1410",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
     "major_id": "cip4-1419",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -7706,14 +7762,6 @@
   {
     "university_id": "us-ipeds-128328",
     "major_id": "cip4-1437",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
-    "major_id": "cip4-1444",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7761,23 +7809,7 @@
   },
   {
     "university_id": "us-ipeds-128328",
-    "major_id": "cip4-2602",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
     "major_id": "cip4-2701",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-128328",
-    "major_id": "cip4-2703",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7810,6 +7842,14 @@
   {
     "university_id": "us-ipeds-128328",
     "major_id": "cip4-3020",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -7857,6 +7897,22 @@
   },
   {
     "university_id": "us-ipeds-128328",
+    "major_id": "cip4-4100",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "major_id": "cip4-4304",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-128328",
     "major_id": "cip4-4501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -7874,6 +7930,14 @@
   {
     "university_id": "us-ipeds-128328",
     "major_id": "cip4-4507",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "major_id": "cip4-4509",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -8337,14 +8401,6 @@
   },
   {
     "university_id": "us-ipeds-130697",
-    "major_id": "cip4-1604",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130697",
     "major_id": "cip4-1609",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -8729,7 +8785,7 @@
   },
   {
     "university_id": "us-ipeds-130794",
-    "major_id": "cip4-1605",
+    "major_id": "cip4-1604",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -8762,14 +8818,6 @@
   {
     "university_id": "us-ipeds-130794",
     "major_id": "cip4-2301",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130794",
-    "major_id": "cip4-2399",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -8914,14 +8962,6 @@
   {
     "university_id": "us-ipeds-130794",
     "major_id": "cip4-4008",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130794",
-    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9121,14 +9161,6 @@
   },
   {
     "university_id": "us-ipeds-130934",
-    "major_id": "cip4-1303",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130934",
     "major_id": "cip4-1304",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -9217,7 +9249,7 @@
   },
   {
     "university_id": "us-ipeds-130934",
-    "major_id": "cip4-2203",
+    "major_id": "cip4-2201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9250,14 +9282,6 @@
   {
     "university_id": "us-ipeds-130934",
     "major_id": "cip4-2601",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130934",
-    "major_id": "cip4-2602",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9305,23 +9329,7 @@
   },
   {
     "university_id": "us-ipeds-130934",
-    "major_id": "cip4-3020",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130934",
     "major_id": "cip4-3105",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-130934",
-    "major_id": "cip4-3899",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9761,6 +9769,14 @@
   },
   {
     "university_id": "us-ipeds-131469",
+    "major_id": "cip4-2401",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-131469",
     "major_id": "cip4-2601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -9770,6 +9786,14 @@
   {
     "university_id": "us-ipeds-131469",
     "major_id": "cip4-2602",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-131469",
+    "major_id": "cip4-2604",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9834,6 +9858,14 @@
   {
     "university_id": "us-ipeds-131469",
     "major_id": "cip4-3022",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-131469",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -9986,14 +10018,6 @@
   {
     "university_id": "us-ipeds-131469",
     "major_id": "cip4-4511",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-131469",
-    "major_id": "cip4-5001",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -10193,6 +10217,14 @@
   },
   {
     "university_id": "us-ipeds-131496",
+    "major_id": "cip4-0301",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-131496",
     "major_id": "cip4-0501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -10202,6 +10234,14 @@
   {
     "university_id": "us-ipeds-131496",
     "major_id": "cip4-0502",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-131496",
+    "major_id": "cip4-0909",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -10593,14 +10633,6 @@
   },
   {
     "university_id": "us-ipeds-131520",
-    "major_id": "cip4-0904",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-131520",
     "major_id": "cip4-0907",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -10618,14 +10650,6 @@
   {
     "university_id": "us-ipeds-131520",
     "major_id": "cip4-0999",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-131520",
-    "major_id": "cip4-1105",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -11129,14 +11153,6 @@
   },
   {
     "university_id": "us-ipeds-132903",
-    "major_id": "cip4-2203",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-132903",
     "major_id": "cip4-2301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -11433,14 +11449,6 @@
   },
   {
     "university_id": "us-ipeds-132903",
-    "major_id": "cip4-5109",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-132903",
     "major_id": "cip4-5110",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -11713,14 +11721,6 @@
   },
   {
     "university_id": "us-ipeds-133650",
-    "major_id": "cip4-2201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-133650",
     "major_id": "cip4-2301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -11802,6 +11802,14 @@
   {
     "university_id": "us-ipeds-133650",
     "major_id": "cip4-4407",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-133650",
+    "major_id": "cip4-4501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -11905,6 +11913,14 @@
   },
   {
     "university_id": "us-ipeds-133650",
+    "major_id": "cip4-5199",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-133650",
     "major_id": "cip4-5202",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -11970,14 +11986,6 @@
   {
     "university_id": "us-ipeds-134097",
     "major_id": "cip4-1101",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-134097",
-    "major_id": "cip4-1303",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -12921,14 +12929,6 @@
   },
   {
     "university_id": "us-ipeds-134130",
-    "major_id": "cip4-2401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-134130",
     "major_id": "cip4-2601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -13321,14 +13321,6 @@
   },
   {
     "university_id": "us-ipeds-135726",
-    "major_id": "cip4-0402",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-135726",
     "major_id": "cip4-0409",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -13497,6 +13489,14 @@
   },
   {
     "university_id": "us-ipeds-135726",
+    "major_id": "cip4-1605",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-135726",
     "major_id": "cip4-1609",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -13633,6 +13633,14 @@
   },
   {
     "university_id": "us-ipeds-135726",
+    "major_id": "cip4-3044",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-135726",
     "major_id": "cip4-3105",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -13698,14 +13706,6 @@
   {
     "university_id": "us-ipeds-135726",
     "major_id": "cip4-4201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-135726",
-    "major_id": "cip4-4228",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -13810,6 +13810,14 @@
   {
     "university_id": "us-ipeds-135726",
     "major_id": "cip4-5009",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-135726",
+    "major_id": "cip4-5010",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -14273,14 +14281,6 @@
   },
   {
     "university_id": "us-ipeds-137351",
-    "major_id": "cip4-3099",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-137351",
     "major_id": "cip4-3801",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -14633,14 +14633,6 @@
   },
   {
     "university_id": "us-ipeds-137847",
-    "major_id": "cip4-0907",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-137847",
     "major_id": "cip4-0909",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -14658,6 +14650,14 @@
   {
     "university_id": "us-ipeds-137847",
     "major_id": "cip4-1101",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-137847",
+    "major_id": "cip4-1107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -14785,7 +14785,7 @@
   },
   {
     "university_id": "us-ipeds-137847",
-    "major_id": "cip4-3026",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -14938,6 +14938,14 @@
   {
     "university_id": "us-ipeds-137847",
     "major_id": "cip4-5109",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-137847",
+    "major_id": "cip4-5111",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -15105,14 +15113,6 @@
   },
   {
     "university_id": "us-ipeds-139658",
-    "major_id": "cip4-1604",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139658",
     "major_id": "cip4-1609",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -15210,14 +15210,6 @@
   {
     "university_id": "us-ipeds-139658",
     "major_id": "cip4-2799",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139658",
-    "major_id": "cip4-3001",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -15473,6 +15465,14 @@
   },
   {
     "university_id": "us-ipeds-139755",
+    "major_id": "cip4-0301",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-139755",
     "major_id": "cip4-0402",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -15641,14 +15641,6 @@
   },
   {
     "university_id": "us-ipeds-139755",
-    "major_id": "cip4-2703",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139755",
     "major_id": "cip4-3015",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -15665,7 +15657,7 @@
   },
   {
     "university_id": "us-ipeds-139755",
-    "major_id": "cip4-3099",
+    "major_id": "cip4-4004",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -15738,14 +15730,6 @@
   {
     "university_id": "us-ipeds-139755",
     "major_id": "cip4-5202",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139755",
-    "major_id": "cip4-5206",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -16081,14 +16065,6 @@
   },
   {
     "university_id": "us-ipeds-139959",
-    "major_id": "cip4-1905",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139959",
     "major_id": "cip4-1906",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -16233,14 +16209,6 @@
   },
   {
     "university_id": "us-ipeds-139959",
-    "major_id": "cip4-3022",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139959",
     "major_id": "cip4-3025",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -16258,6 +16226,14 @@
   {
     "university_id": "us-ipeds-139959",
     "major_id": "cip4-3032",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-139959",
+    "major_id": "cip4-3044",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -16449,14 +16425,6 @@
   },
   {
     "university_id": "us-ipeds-139959",
-    "major_id": "cip4-5109",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139959",
     "major_id": "cip4-5120",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -16474,14 +16442,6 @@
   {
     "university_id": "us-ipeds-139959",
     "major_id": "cip4-5123",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-139959",
-    "major_id": "cip4-5131",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -16642,14 +16602,6 @@
   {
     "university_id": "us-ipeds-141060",
     "major_id": "cip4-1401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-141060",
-    "major_id": "cip4-1505",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -17225,14 +17177,6 @@
   },
   {
     "university_id": "us-ipeds-144050",
-    "major_id": "cip4-1413",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-144050",
     "major_id": "cip4-1601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -17426,14 +17370,6 @@
   {
     "university_id": "us-ipeds-144050",
     "major_id": "cip4-4008",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-144050",
-    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -17641,30 +17577,6 @@
   },
   {
     "university_id": "us-ipeds-145637",
-    "major_id": "cip4-0402",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-145637",
-    "major_id": "cip4-0403",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-145637",
-    "major_id": "cip4-0406",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-145637",
     "major_id": "cip4-0409",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -17857,6 +17769,14 @@
   },
   {
     "university_id": "us-ipeds-145637",
+    "major_id": "cip4-1414",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-145637",
     "major_id": "cip4-1418",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -17946,6 +17866,14 @@
   {
     "university_id": "us-ipeds-145637",
     "major_id": "cip4-1612",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-145637",
+    "major_id": "cip4-1905",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -18177,6 +18105,14 @@
   },
   {
     "university_id": "us-ipeds-145637",
+    "major_id": "cip4-4201",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-145637",
     "major_id": "cip4-4227",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -18226,14 +18162,6 @@
   {
     "university_id": "us-ipeds-145637",
     "major_id": "cip4-4511",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-145637",
-    "major_id": "cip4-5002",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -18354,6 +18282,14 @@
   {
     "university_id": "us-ipeds-145637",
     "major_id": "cip4-5208",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-145637",
+    "major_id": "cip4-5209",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -19593,6 +19529,14 @@
   },
   {
     "university_id": "us-ipeds-159009",
+    "major_id": "cip4-1399",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-159009",
     "major_id": "cip4-1500",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -19690,6 +19634,14 @@
   {
     "university_id": "us-ipeds-159009",
     "major_id": "cip4-4407",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-159009",
+    "major_id": "cip4-4501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -19817,7 +19769,7 @@
   },
   {
     "university_id": "us-ipeds-160621",
-    "major_id": "cip4-1313",
+    "major_id": "cip4-1408",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -19825,7 +19777,7 @@
   },
   {
     "university_id": "us-ipeds-160621",
-    "major_id": "cip4-1408",
+    "major_id": "cip4-1409",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20017,6 +19969,14 @@
   },
   {
     "university_id": "us-ipeds-160621",
+    "major_id": "cip4-5220",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160621",
     "major_id": "cip4-5401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20058,6 +20018,14 @@
   {
     "university_id": "us-ipeds-160755",
     "major_id": "cip4-0501",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "major_id": "cip4-0502",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20145,6 +20113,14 @@
   },
   {
     "university_id": "us-ipeds-160755",
+    "major_id": "cip4-1313",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
     "major_id": "cip4-1405",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20161,7 +20137,31 @@
   },
   {
     "university_id": "us-ipeds-160755",
+    "major_id": "cip4-1409",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "major_id": "cip4-1410",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
     "major_id": "cip4-1412",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "major_id": "cip4-1419",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20361,14 +20361,6 @@
   },
   {
     "university_id": "us-ipeds-160755",
-    "major_id": "cip4-4303",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-160755",
     "major_id": "cip4-4399",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20394,6 +20386,14 @@
   {
     "university_id": "us-ipeds-160755",
     "major_id": "cip4-4506",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "major_id": "cip4-4507",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20721,6 +20721,14 @@
   },
   {
     "university_id": "us-ipeds-162928",
+    "major_id": "cip4-1601",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-162928",
     "major_id": "cip4-1605",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20793,6 +20801,14 @@
   },
   {
     "university_id": "us-ipeds-162928",
+    "major_id": "cip4-2613",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-162928",
     "major_id": "cip4-2615",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20857,14 +20873,6 @@
   },
   {
     "university_id": "us-ipeds-162928",
-    "major_id": "cip4-3099",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-162928",
     "major_id": "cip4-3801",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -20921,7 +20929,7 @@
   },
   {
     "university_id": "us-ipeds-162928",
-    "major_id": "cip4-4404",
+    "major_id": "cip4-4501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20946,6 +20954,14 @@
   {
     "university_id": "us-ipeds-162928",
     "major_id": "cip4-4506",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-162928",
+    "major_id": "cip4-4507",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -20994,6 +21010,14 @@
   {
     "university_id": "us-ipeds-162928",
     "major_id": "cip4-5009",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-162928",
+    "major_id": "cip4-5099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -21369,14 +21393,6 @@
   },
   {
     "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1599",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
     "major_id": "cip4-1601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -21441,38 +21457,6 @@
   },
   {
     "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1901",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1904",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1905",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1906",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
     "major_id": "cip4-1907",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -21481,31 +21465,7 @@
   },
   {
     "university_id": "us-ipeds-163286",
-    "major_id": "cip4-1909",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-2200",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
     "major_id": "cip4-2301",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -21522,14 +21482,6 @@
   {
     "university_id": "us-ipeds-163286",
     "major_id": "cip4-2602",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-2607",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -21554,6 +21506,14 @@
   {
     "university_id": "us-ipeds-163286",
     "major_id": "cip4-2701",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-163286",
+    "major_id": "cip4-3031",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -21594,14 +21554,6 @@
   {
     "university_id": "us-ipeds-163286",
     "major_id": "cip4-3802",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-163286",
-    "major_id": "cip4-4001",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -22073,14 +22025,6 @@
   },
   {
     "university_id": "us-ipeds-164739",
-    "major_id": "cip4-0502",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-164739",
     "major_id": "cip4-0901",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -22209,7 +22153,7 @@
   },
   {
     "university_id": "us-ipeds-164739",
-    "major_id": "cip4-4228",
+    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -22241,7 +22185,15 @@
   },
   {
     "university_id": "us-ipeds-164739",
-    "major_id": "cip4-5010",
+    "major_id": "cip4-4511",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164739",
+    "major_id": "cip4-5004",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -22305,6 +22257,14 @@
   },
   {
     "university_id": "us-ipeds-164739",
+    "major_id": "cip4-5210",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164739",
     "major_id": "cip4-5211",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -22346,14 +22306,6 @@
   {
     "university_id": "us-ipeds-164739",
     "major_id": "cip4-5299",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-164739",
-    "major_id": "cip4-5302",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -22418,14 +22370,6 @@
   {
     "university_id": "us-ipeds-164748",
     "major_id": "cip4-5010",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-164748",
-    "major_id": "cip4-5099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -22769,6 +22713,22 @@
   },
   {
     "university_id": "us-ipeds-164924",
+    "major_id": "cip4-5115",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164924",
+    "major_id": "cip4-5122",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164924",
     "major_id": "cip4-5138",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -22882,6 +22842,14 @@
   {
     "university_id": "us-ipeds-164988",
     "major_id": "cip4-0909",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164988",
+    "major_id": "cip4-0999",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -23057,14 +23025,6 @@
   },
   {
     "university_id": "us-ipeds-164988",
-    "major_id": "cip4-1907",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-164988",
     "major_id": "cip4-2301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -23153,6 +23113,22 @@
   },
   {
     "university_id": "us-ipeds-164988",
+    "major_id": "cip4-3039",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164988",
+    "major_id": "cip4-3042",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-164988",
     "major_id": "cip4-3049",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -23226,14 +23202,6 @@
   {
     "university_id": "us-ipeds-164988",
     "major_id": "cip4-4201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-164988",
-    "major_id": "cip4-4227",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -23545,14 +23513,6 @@
   },
   {
     "university_id": "us-ipeds-165015",
-    "major_id": "cip4-2401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-165015",
     "major_id": "cip4-2601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -23562,6 +23522,14 @@
   {
     "university_id": "us-ipeds-165015",
     "major_id": "cip4-2602",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-165015",
+    "major_id": "cip4-2604",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -24929,6 +24897,14 @@
   },
   {
     "university_id": "us-ipeds-166683",
+    "major_id": "cip4-3035",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-166683",
     "major_id": "cip4-3039",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -25002,22 +24978,6 @@
   {
     "university_id": "us-ipeds-166683",
     "major_id": "cip4-5009",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-166683",
-    "major_id": "cip4-5201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-166683",
-    "major_id": "cip4-5208",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -25202,6 +25162,14 @@
   {
     "university_id": "us-ipeds-167358",
     "major_id": "cip4-1435",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-167358",
+    "major_id": "cip4-1442",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -25849,14 +25817,6 @@
   },
   {
     "university_id": "us-ipeds-168148",
-    "major_id": "cip4-2401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-168148",
     "major_id": "cip4-2601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -25954,6 +25914,14 @@
   {
     "university_id": "us-ipeds-168148",
     "major_id": "cip4-3031",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-168148",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -26194,6 +26162,14 @@
   {
     "university_id": "us-ipeds-170976",
     "major_id": "cip4-1108",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-170976",
+    "major_id": "cip4-1304",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -26929,6 +26905,14 @@
   },
   {
     "university_id": "us-ipeds-174844",
+    "major_id": "cip4-2313",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-174844",
     "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -27010,14 +26994,6 @@
   {
     "university_id": "us-ipeds-174844",
     "major_id": "cip4-4008",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-174844",
-    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -27186,14 +27162,6 @@
   {
     "university_id": "us-ipeds-179867",
     "major_id": "cip4-0909",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-179867",
-    "major_id": "cip4-0999",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -27609,14 +27577,6 @@
   },
   {
     "university_id": "us-ipeds-179867",
-    "major_id": "cip4-4299",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-179867",
     "major_id": "cip4-4502",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -27745,14 +27705,6 @@
   },
   {
     "university_id": "us-ipeds-179867",
-    "major_id": "cip4-5199",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-179867",
     "major_id": "cip4-5202",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -27849,7 +27801,23 @@
   },
   {
     "university_id": "us-ipeds-182670",
+    "major_id": "cip4-0599",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-182670",
     "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-182670",
+    "major_id": "cip4-1401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -28274,14 +28242,6 @@
   {
     "university_id": "us-ipeds-186131",
     "major_id": "cip4-1408",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-186131",
-    "major_id": "cip4-1409",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -28817,6 +28777,14 @@
   },
   {
     "university_id": "us-ipeds-189097",
+    "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-189097",
     "major_id": "cip4-1301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -28961,6 +28929,14 @@
   },
   {
     "university_id": "us-ipeds-189097",
+    "major_id": "cip4-3001",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-189097",
     "major_id": "cip4-3008",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -28986,6 +28962,30 @@
   {
     "university_id": "us-ipeds-189097",
     "major_id": "cip4-3025",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-189097",
+    "major_id": "cip4-3033",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-189097",
+    "major_id": "cip4-3049",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-189097",
+    "major_id": "cip4-3071",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -29385,14 +29385,6 @@
   },
   {
     "university_id": "us-ipeds-190099",
-    "major_id": "cip4-4201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-190099",
     "major_id": "cip4-4227",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -29450,14 +29442,6 @@
   {
     "university_id": "us-ipeds-190099",
     "major_id": "cip4-4511",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-190099",
-    "major_id": "cip4-4513",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -29546,6 +29530,14 @@
   {
     "university_id": "us-ipeds-190150",
     "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-190150",
+    "major_id": "cip4-1301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -29730,6 +29722,14 @@
   {
     "university_id": "us-ipeds-190150",
     "major_id": "cip4-2602",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-190150",
+    "major_id": "cip4-2611",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -30297,14 +30297,6 @@
   },
   {
     "university_id": "us-ipeds-190415",
-    "major_id": "cip4-1499",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-190415",
     "major_id": "cip4-1601",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -30457,6 +30449,22 @@
   },
   {
     "university_id": "us-ipeds-190415",
+    "major_id": "cip4-3025",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-190415",
+    "major_id": "cip4-3027",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-190415",
     "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -30522,6 +30530,14 @@
   {
     "university_id": "us-ipeds-190415",
     "major_id": "cip4-4201",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-190415",
+    "major_id": "cip4-4227",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -31177,14 +31193,6 @@
   },
   {
     "university_id": "us-ipeds-193900",
-    "major_id": "cip4-1905",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-193900",
     "major_id": "cip4-2200",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -31321,6 +31329,14 @@
   },
   {
     "university_id": "us-ipeds-193900",
+    "major_id": "cip4-3070",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-193900",
     "major_id": "cip4-3801",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -31354,14 +31370,6 @@
   {
     "university_id": "us-ipeds-193900",
     "major_id": "cip4-4227",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-193900",
-    "major_id": "cip4-4402",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -31625,6 +31633,14 @@
   },
   {
     "university_id": "us-ipeds-195030",
+    "major_id": "cip4-1002",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-195030",
     "major_id": "cip4-1107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -31826,6 +31842,14 @@
   {
     "university_id": "us-ipeds-195030",
     "major_id": "cip4-2799",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-195030",
+    "major_id": "cip4-3000",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32089,6 +32113,14 @@
   },
   {
     "university_id": "us-ipeds-196079",
+    "major_id": "cip4-1304",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196079",
     "major_id": "cip4-1401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -32233,14 +32265,6 @@
   },
   {
     "university_id": "us-ipeds-196079",
-    "major_id": "cip4-2604",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-196079",
     "major_id": "cip4-2615",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -32345,6 +32369,14 @@
   },
   {
     "university_id": "us-ipeds-196079",
+    "major_id": "cip4-4404",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196079",
     "major_id": "cip4-4407",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -32442,6 +32474,14 @@
   {
     "university_id": "us-ipeds-196079",
     "major_id": "cip4-5009",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196079",
+    "major_id": "cip4-5122",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32649,7 +32689,7 @@
   },
   {
     "university_id": "us-ipeds-196097",
-    "major_id": "cip4-1413",
+    "major_id": "cip4-1418",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32666,14 +32706,6 @@
   {
     "university_id": "us-ipeds-196097",
     "major_id": "cip4-1601",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-196097",
-    "major_id": "cip4-1605",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32698,6 +32730,14 @@
   {
     "university_id": "us-ipeds-196097",
     "major_id": "cip4-2313",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196097",
+    "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32786,6 +32826,22 @@
   {
     "university_id": "us-ipeds-196097",
     "major_id": "cip4-3033",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196097",
+    "major_id": "cip4-3035",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196097",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -32985,6 +33041,14 @@
   },
   {
     "university_id": "us-ipeds-196097",
+    "major_id": "cip4-5203",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196097",
     "major_id": "cip4-5401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -33082,6 +33146,14 @@
   {
     "university_id": "us-ipeds-196413",
     "major_id": "cip4-1101",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196413",
+    "major_id": "cip4-1102",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -33330,6 +33402,14 @@
   {
     "university_id": "us-ipeds-196413",
     "major_id": "cip4-2703",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-196413",
+    "major_id": "cip4-2705",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -34393,14 +34473,6 @@
   },
   {
     "university_id": "us-ipeds-198419",
-    "major_id": "cip4-4299",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-198419",
     "major_id": "cip4-4405",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -34897,6 +34969,14 @@
   },
   {
     "university_id": "us-ipeds-199102",
+    "major_id": "cip4-5102",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-199102",
     "major_id": "cip4-5107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -35002,14 +35082,6 @@
   {
     "university_id": "us-ipeds-199120",
     "major_id": "cip4-0904",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199120",
-    "major_id": "cip4-0907",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -35161,6 +35233,22 @@
   },
   {
     "university_id": "us-ipeds-199120",
+    "major_id": "cip4-3044",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-199120",
+    "major_id": "cip4-3070",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-199120",
     "major_id": "cip4-3105",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -35210,14 +35298,6 @@
   {
     "university_id": "us-ipeds-199120",
     "major_id": "cip4-4099",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199120",
-    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -35449,14 +35529,6 @@
   },
   {
     "university_id": "us-ipeds-199193",
-    "major_id": "cip4-0112",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199193",
     "major_id": "cip4-0301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -35490,22 +35562,6 @@
   {
     "university_id": "us-ipeds-199193",
     "major_id": "cip4-0404",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199193",
-    "major_id": "cip4-0501",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199193",
-    "major_id": "cip4-0502",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -35682,14 +35738,6 @@
   {
     "university_id": "us-ipeds-199193",
     "major_id": "cip4-1601",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-199193",
-    "major_id": "cip4-1609",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -36153,6 +36201,14 @@
   },
   {
     "university_id": "us-ipeds-199847",
+    "major_id": "cip4-2706",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-199847",
     "major_id": "cip4-3105",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -36306,14 +36362,6 @@
   {
     "university_id": "us-ipeds-201645",
     "major_id": "cip4-0402",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-201645",
-    "major_id": "cip4-0499",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -36778,14 +36826,6 @@
   {
     "university_id": "us-ipeds-201645",
     "major_id": "cip4-5102",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-201645",
-    "major_id": "cip4-5111",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37361,6 +37401,14 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1109",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-1110",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -37417,7 +37465,23 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1409",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-1410",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1411",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37433,7 +37497,39 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1413",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1414",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-1419",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1433",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1436",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37465,6 +37561,14 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1445",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-1499",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -37482,6 +37586,22 @@
   {
     "university_id": "us-ipeds-211440",
     "major_id": "cip4-1503",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1504",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-1513",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37585,6 +37705,14 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-2399",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -37609,7 +37737,23 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-2609",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-2611",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-2612",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37721,6 +37865,46 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-3030",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-3031",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-3033",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-3048",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-3071",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -37801,7 +37985,31 @@
   },
   {
     "university_id": "us-ipeds-211440",
+    "major_id": "cip4-4404",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
     "major_id": "cip4-4405",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-4502",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-4503",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37826,6 +38034,14 @@
   {
     "university_id": "us-ipeds-211440",
     "major_id": "cip4-4510",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-4511",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -37914,6 +38130,14 @@
   {
     "university_id": "us-ipeds-211440",
     "major_id": "cip4-5107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "major_id": "cip4-5199",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -38194,6 +38418,14 @@
   {
     "university_id": "us-ipeds-213543",
     "major_id": "cip4-2301",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-213543",
+    "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -38690,6 +38922,14 @@
   {
     "university_id": "us-ipeds-215062",
     "major_id": "cip4-2301",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-215062",
+    "major_id": "cip4-2313",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -39297,23 +39537,7 @@
   },
   {
     "university_id": "us-ipeds-216597",
-    "major_id": "cip4-3023",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-216597",
     "major_id": "cip4-3801",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-216597",
-    "major_id": "cip4-3802",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -39481,6 +39705,14 @@
   },
   {
     "university_id": "us-ipeds-216597",
+    "major_id": "cip4-5210",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-216597",
     "major_id": "cip4-5211",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -39514,14 +39746,6 @@
   {
     "university_id": "us-ipeds-216597",
     "major_id": "cip4-5215",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-216597",
-    "major_id": "cip4-5299",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -39625,6 +39849,14 @@
   },
   {
     "university_id": "us-ipeds-217156",
+    "major_id": "cip4-1435",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217156",
     "major_id": "cip4-1499",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -39666,14 +39898,6 @@
   {
     "university_id": "us-ipeds-217156",
     "major_id": "cip4-2313",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-217156",
-    "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -40073,6 +40297,14 @@
   },
   {
     "university_id": "us-ipeds-217402",
+    "major_id": "cip4-1311",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217402",
     "major_id": "cip4-1313",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -40162,6 +40394,14 @@
   {
     "university_id": "us-ipeds-217402",
     "major_id": "cip4-2613",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217402",
+    "major_id": "cip4-2615",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -40330,6 +40570,14 @@
   {
     "university_id": "us-ipeds-217402",
     "major_id": "cip4-5122",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217402",
+    "major_id": "cip4-5138",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -40513,6 +40761,14 @@
   },
   {
     "university_id": "us-ipeds-217882",
+    "major_id": "cip4-1107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217882",
     "major_id": "cip4-1310",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -40626,6 +40882,14 @@
   {
     "university_id": "us-ipeds-217882",
     "major_id": "cip4-1435",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217882",
+    "major_id": "cip4-1499",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -40881,6 +41145,14 @@
   },
   {
     "university_id": "us-ipeds-217882",
+    "major_id": "cip4-5132",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-217882",
     "major_id": "cip4-5138",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -41033,6 +41305,14 @@
   },
   {
     "university_id": "us-ipeds-221759",
+    "major_id": "cip4-0409",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-221759",
     "major_id": "cip4-0502",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -41090,14 +41370,6 @@
   {
     "university_id": "us-ipeds-221759",
     "major_id": "cip4-1310",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-221759",
-    "major_id": "cip4-1313",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -41498,14 +41770,6 @@
   {
     "university_id": "us-ipeds-221759",
     "major_id": "cip4-5122",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-221759",
-    "major_id": "cip4-5123",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -42297,6 +42561,22 @@
   },
   {
     "university_id": "us-ipeds-223232",
+    "major_id": "cip4-3014",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-223232",
+    "major_id": "cip4-3022",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-223232",
     "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -42409,6 +42689,14 @@
   },
   {
     "university_id": "us-ipeds-223232",
+    "major_id": "cip4-4506",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-223232",
     "major_id": "cip4-4509",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -42482,14 +42770,6 @@
   {
     "university_id": "us-ipeds-223232",
     "major_id": "cip4-5102",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-223232",
-    "major_id": "cip4-5109",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -42617,14 +42897,6 @@
   },
   {
     "university_id": "us-ipeds-223232",
-    "major_id": "cip4-5215",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-223232",
     "major_id": "cip4-5217",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -42649,23 +42921,7 @@
   },
   {
     "university_id": "us-ipeds-223232",
-    "major_id": "cip4-5299",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-223232",
     "major_id": "cip4-5401",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-226152",
-    "major_id": "cip4-0502",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -42993,6 +43249,14 @@
   },
   {
     "university_id": "us-ipeds-227757",
+    "major_id": "cip4-1414",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-227757",
     "major_id": "cip4-1419",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -43313,14 +43577,6 @@
   },
   {
     "university_id": "us-ipeds-227757",
-    "major_id": "cip4-5201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-227757",
     "major_id": "cip4-5202",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -43346,14 +43602,6 @@
   {
     "university_id": "us-ipeds-228778",
     "major_id": "cip4-0402",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-0403",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43425,47 +43673,7 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1104",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-1301",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1303",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1304",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1310",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1313",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43521,7 +43729,7 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1414",
+    "major_id": "cip4-1413",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43529,7 +43737,7 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1418",
+    "major_id": "cip4-1414",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43554,14 +43762,6 @@
   {
     "university_id": "us-ipeds-228778",
     "major_id": "cip4-1439",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-1515",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43649,22 +43849,6 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-2201",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-2202",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-2301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -43705,23 +43889,7 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-2604",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-2605",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-2613",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43785,14 +43953,6 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-3022",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-3023",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -43809,7 +43969,7 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-3032",
+    "major_id": "cip4-3033",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43817,7 +43977,15 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-3033",
+    "major_id": "cip4-3035",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-228778",
+    "major_id": "cip4-3071",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -43905,14 +44073,6 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-4228",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-4405",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -43946,14 +44106,6 @@
   {
     "university_id": "us-ipeds-228778",
     "major_id": "cip4-4507",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
-    "major_id": "cip4-4509",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -44057,14 +44209,6 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-5120",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-5122",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -44129,14 +44273,6 @@
   },
   {
     "university_id": "us-ipeds-228778",
-    "major_id": "cip4-5213",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228778",
     "major_id": "cip4-5214",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -44162,6 +44298,14 @@
   {
     "university_id": "us-ipeds-228875",
     "major_id": "cip4-0301",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-228875",
+    "major_id": "cip4-0501",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -44273,14 +44417,6 @@
   },
   {
     "university_id": "us-ipeds-228875",
-    "major_id": "cip4-1503",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228875",
     "major_id": "cip4-1609",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -44370,6 +44506,14 @@
   {
     "university_id": "us-ipeds-228875",
     "major_id": "cip4-3019",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-228875",
+    "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -44593,14 +44737,6 @@
   },
   {
     "university_id": "us-ipeds-228875",
-    "major_id": "cip4-5131",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-228875",
     "major_id": "cip4-5136",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -44610,6 +44746,14 @@
   {
     "university_id": "us-ipeds-228875",
     "major_id": "cip4-5138",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-228875",
+    "major_id": "cip4-5201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -45057,6 +45201,14 @@
   },
   {
     "university_id": "us-ipeds-231651",
+    "major_id": "cip4-2200",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-231651",
     "major_id": "cip4-2203",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -45082,6 +45234,14 @@
   {
     "university_id": "us-ipeds-231651",
     "major_id": "cip4-3001",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-231651",
+    "major_id": "cip4-3011",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -45209,7 +45369,23 @@
   },
   {
     "university_id": "us-ipeds-231651",
+    "major_id": "cip4-5009",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-231651",
     "major_id": "cip4-5107",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-231651",
+    "major_id": "cip4-5115",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -45338,6 +45514,14 @@
   {
     "university_id": "us-ipeds-234076",
     "major_id": "cip4-1101",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-234076",
+    "major_id": "cip4-1107",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -45569,6 +45753,14 @@
   },
   {
     "university_id": "us-ipeds-234076",
+    "major_id": "cip4-2706",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-234076",
     "major_id": "cip4-3013",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -45650,6 +45842,14 @@
   {
     "university_id": "us-ipeds-234076",
     "major_id": "cip4-4201",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-234076",
+    "major_id": "cip4-4227",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -45762,14 +45962,6 @@
   {
     "university_id": "us-ipeds-234076",
     "major_id": "cip4-5138",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-234076",
-    "major_id": "cip4-5201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -46018,14 +46210,6 @@
   {
     "university_id": "us-ipeds-236948",
     "major_id": "cip4-1314",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-236948",
-    "major_id": "cip4-1399",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -46297,6 +46481,14 @@
   },
   {
     "university_id": "us-ipeds-236948",
+    "major_id": "cip4-2314",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-236948",
     "major_id": "cip4-2401",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -46425,6 +46617,14 @@
   },
   {
     "university_id": "us-ipeds-236948",
+    "major_id": "cip4-3017",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-236948",
     "major_id": "cip4-3018",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -46474,6 +46674,14 @@
   {
     "university_id": "us-ipeds-236948",
     "major_id": "cip4-3044",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-236948",
+    "major_id": "cip4-3071",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -46865,14 +47073,6 @@
   },
   {
     "university_id": "us-ipeds-236948",
-    "major_id": "cip4-5212",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-236948",
     "major_id": "cip4-5213",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -47065,6 +47265,14 @@
   },
   {
     "university_id": "us-ipeds-240444",
+    "major_id": "cip4-1399",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-240444",
     "major_id": "cip4-1403",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -47122,6 +47330,14 @@
   {
     "university_id": "us-ipeds-240444",
     "major_id": "cip4-1412",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-240444",
+    "major_id": "cip4-1414",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -47226,14 +47442,6 @@
   {
     "university_id": "us-ipeds-240444",
     "major_id": "cip4-1612",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-240444",
-    "major_id": "cip4-1904",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -47386,6 +47594,14 @@
   {
     "university_id": "us-ipeds-240444",
     "major_id": "cip4-3033",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-240444",
+    "major_id": "cip4-3044",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -47577,14 +47793,6 @@
   },
   {
     "university_id": "us-ipeds-240444",
-    "major_id": "cip4-5109",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-240444",
     "major_id": "cip4-5120",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -47745,6 +47953,14 @@
   },
   {
     "university_id": "us-ipeds-242705",
+    "major_id": "cip4-1312",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-242705",
     "major_id": "cip4-1410",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -47826,6 +48042,14 @@
   {
     "university_id": "us-ipeds-242705",
     "major_id": "cip4-4005",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-242705",
+    "major_id": "cip4-4301",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -48017,6 +48241,14 @@
   },
   {
     "university_id": "us-ipeds-243744",
+    "major_id": "cip4-1448",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-243744",
     "major_id": "cip4-1499",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -48153,7 +48385,7 @@
   },
   {
     "university_id": "us-ipeds-243744",
-    "major_id": "cip4-3033",
+    "major_id": "cip4-3070",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -48937,6 +49169,14 @@
   },
   {
     "university_id": "us-ipeds-243780",
+    "major_id": "cip4-3071",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-243780",
     "major_id": "cip4-3099",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
@@ -48994,14 +49234,6 @@
   {
     "university_id": "us-ipeds-243780",
     "major_id": "cip4-4008",
-    "credential_level": 3,
-    "credential_title": "Bachelor's Degree",
-    "available": true,
-    "source": "College Scorecard"
-  },
-  {
-    "university_id": "us-ipeds-243780",
-    "major_id": "cip4-4201",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
@@ -49186,6 +49418,14 @@
   {
     "university_id": "us-ipeds-243780",
     "major_id": "cip4-5209",
+    "credential_level": 3,
+    "credential_title": "Bachelor's Degree",
+    "available": true,
+    "source": "College Scorecard"
+  },
+  {
+    "university_id": "us-ipeds-243780",
+    "major_id": "cip4-5210",
     "credential_level": 3,
     "credential_title": "Bachelor's Degree",
     "available": true,
