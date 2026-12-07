@@ -9,21 +9,21 @@
     "web": "https://www.stevenspass.com/",
     "report": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
     "status": "Closed",
-    "note": "Dec 5 resort-supplied closure report; Dec 11 projected opening, not confirmed.",
+    "note": "Dec 7 resort-supplied report confirms closure; Dec 11 projected opening, not confirmed. Latest official snow measurements Dec 6.",
     "source": "https://www.onthesnow.com/washington/stevens-pass-resort/skireport",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "road": "https://wsdot.com/travel/real-time/mountainpasses/10",
     "roadLabel": "US-2 pass",
     "cam": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
       "lifts": 0,
       "trails": 0,
       "baseIn": 24,
       "snow24In": 0,
-      "location": "Resort-reported base depth (stake elevation unspecified); closure corroborated by OnTheSnow Dec 5."
+      "location": "Official resort base depth and 24h snowfall, stake elevation unspecified; Dec 6 closure corroborated by Powder Finder."
     }
   },
   {
@@ -36,15 +36,15 @@
     "web": "https://www.summitatsnoqualmie.com/",
     "report": "https://www.summitatsnoqualmie.com/mountain-report",
     "status": "Closed",
-    "note": "Dec 5 resort-supplied report shows closed; projected Dec 26 opening is not confirmed. Official lift data did not load.",
+    "note": "Dec 6 resort-supplied closure report; official Summit West and Alpental schedules confirm closed Dec 7. Dec 26 projected opening, not confirmed.",
     "source": "https://www.onthesnow.com/washington/the-summit-at-snoqualmie/skireport",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "road": "https://wsdot.com/travel/real-time/mountainpasses/Snoqualmie",
     "roadLabel": "I-90 pass",
     "cam": "https://www.summitatsnoqualmie.com/mountain-report",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "https://www.onthesnow.com/washington/the-summit-at-snoqualmie/skireport",
       "lifts": 0,
       "trails": 0,
@@ -62,22 +62,22 @@
     "elevation": 1700,
     "web": "https://www.missionridge.com/",
     "report": "https://www.missionridge.com/weather-updates/",
-    "status": "Limited operations planned",
-    "note": "Dec 6 official report schedules three chairs, rope tow and carpet 9am–4pm; actual Sunday openings not yet confirmed. Dec 5 operations verified.",
-    "source": "https://www.missionridge.com/news/12-6-26-conditions-report/",
-    "checked": "2026-12-06",
+    "status": "Closed",
+    "note": "Officially closed Dec 7–10; planned reopening Dec 11. Dec 7 resort-supplied report confirms zero lifts and trails open.",
+    "source": "https://www.missionridge.com/news/closed-mon-thu-re-open-fri-12-11/",
+    "checked": "2026-12-07",
     "road": "https://wsdot.com/travel/real-time/mountain-pass-reports",
     "roadLabel": "WA mountain passes",
     "cam": "https://www.missionridge.com/mission-ridge-app/",
     "camLabel": "Webcams (resort app)",
     "metrics": {
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "source": "https://www.onthesnow.com/washington/mission-ridge/skireport",
-      "lifts": 5,
-      "trails": 22,
+      "lifts": 0,
+      "trails": 0,
       "baseIn": 12,
       "snow24In": null,
-      "location": "Base area 4,570 ft; five lifts corroborated by Dec 5 official report. Overnight snowfall and daily total differ; no verified 24-hour total."
+      "location": "Base area 4,570 ft; no verified rolling 24-hour snowfall measurement."
     }
   },
   {
@@ -90,21 +90,22 @@
     "web": "https://www.whistlerblackcomb.com/",
     "report": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
     "status": "Open",
-    "note": "Dec 6 resort-supplied report lists 12 lifts and 70 runs open; early-season terrain.",
+    "note": "Dec 7 resort-supplied report lists 12 lifts and 50 trails open; early-season terrain.",
     "source": "https://www.onthesnow.com/canada/whistler-blackcomb/skireport",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "road": "https://www.drivebc.ca/delays",
     "roadLabel": "BC highway delays",
     "cam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source": "https://www.onthesnow.com/canada/whistler-blackcomb/skireport",
       "lifts": 12,
-      "trails": 70,
+      "trails": 50,
       "baseIn": 39,
-      "snow24In": null,
-      "location": "Summit 7,493 ft; daily snowfall history not an explicit 24-hour measurement; modeled SnowWay snowfall excluded."
+      "snow24In": 0.8,
+      "snowSource": "https://www.whistler.com/weather/",
+      "location": "OnTheSnow summit 7,493 ft; tourism authority mountain report Dec 7 6:55am gives 2 cm in 24h (stake elevation unspecified)."
     },
     "snowReport": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
   },
@@ -118,21 +119,22 @@
     "web": "https://www.crystalmountainresort.com/",
     "report": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
     "status": "Limited operations",
-    "note": "Official site confirms daily limited operations; latest verified lift and trail counts are Dec 5.",
+    "note": "Official site confirms daily limited operations; Dec 7 resort-supplied report lists 4 lifts and 10 trails open, corroborated by OpenSnow.",
     "source": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "road": "https://wsdot.com/travel/real-time/mountain-pass-reports/road/410",
     "roadLabel": "SR-410 conditions",
     "cam": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "source": "https://www.onthesnow.com/washington/crystal-mountain-wa/skireport",
       "lifts": 4,
       "trails": 10,
-      "baseIn": 5,
-      "snow24In": null,
-      "location": "Base area 4,400 ft; daily snowfall history not an explicit 24-hour measurement."
+      "baseIn": 8,
+      "snow24In": 0,
+      "snowSource": "https://opensnow.com/location/crystalmountain/snow-report",
+      "location": "OnTheSnow base area 4,400 ft; OpenSnow Dec 7 4:51am reported 24h snow (measurement location unspecified), consistent with resort daily snowfall history."
     }
   }
 ]
