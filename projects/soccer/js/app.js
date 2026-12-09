@@ -76,6 +76,10 @@ function renderResults(league) {
   `;
 }
 
+function displayStat(value, minimum = 0) {
+  return Number.isSafeInteger(value) && value >= minimum ? value : "—";
+}
+
 function renderStandings(league) {
   const body = league.standings
     .map(
@@ -83,12 +87,12 @@ function renderStandings(league) {
         <tr>
           <td>${index + 1}</td>
           <td>${escapeHtml(team.team)}</td>
-          <td>${team.p}</td>
-          <td class="secondary-stat">${team.w}</td>
-          <td class="secondary-stat">${team.d}</td>
-          <td class="secondary-stat">${team.l}</td>
-          <td>${team.gd}</td>
-          <td><strong>${team.pts}</strong></td>
+          <td>${displayStat(team.p)}</td>
+          <td class="secondary-stat">${displayStat(team.w)}</td>
+          <td class="secondary-stat">${displayStat(team.d)}</td>
+          <td class="secondary-stat">${displayStat(team.l)}</td>
+          <td>${displayStat(team.gd, -Infinity)}</td>
+          <td><strong>${displayStat(team.pts)}</strong></td>
         </tr>
       `
     )
@@ -126,7 +130,7 @@ function renderLeaders(element, title, items, valueKey, leaderDate) {
         <tr>
           <td>${escapeHtml(item.player)}</td>
           <td>${escapeHtml(item.team)}</td>
-          <td><strong>${item[valueKey]}</strong></td>
+          <td><strong>${displayStat(item[valueKey])}</strong></td>
         </tr>
       `
     )

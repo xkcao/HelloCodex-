@@ -95,27 +95,64 @@ function sortRows(records,view,sort){
   });
 }
 
-function acceptance(record){return record.admissions?.acceptance_rate==null?"—":`${record.admissions.acceptance_rate}%`;}
-
-function renderUniversityGroup(records,sort){
-  const sorted=sortRows(records,"university",sort);
-  const first=sorted[0];
-  const university=first.university;
-  const tuition=first.tuition?.tuition;
-  const median1=median(sorted.map(r=>r.salary?.earnings_1yr));
-  const rows=sorted.map(r=>`<tr><td>${r.major.name}</td><td class="metric">${currency(r.salary?.earnings_1yr)}</td><td class="metric">${currency(r.salary?.earnings_4yr)}</td></tr>`).join("");
-  return `<details class="result-card"><summary><div class="result-main"><strong>${university.name}</strong><span>${university.city}, ${university.state} · ${university.type}</span></div><div class="result-stats"><span><small>Bachelor's programs</small><b>${sorted.length}</b></span><span><small>Median across bachelor's programs</small><b>${currency(median1)}</b></span><span><small>In-state tuition</small><b>${currency(tuition)}</b></span><span><small>Acceptance rate</small><b>${acceptance(first)}</b></span></div><span class="expand-label">View majors</span></summary><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Major</th><th>1-year median earnings</th><th>4-year median earnings</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
+function acceptance(record){
+  const rate=record.admissions?.acceptance_rate;
+  return Number.isFinite(rate) && rate>=0 && rate<=100 ? rate+"%" : "—";
 }
 
-function renderMajorGroup(records,sort){
-  const sorted=sortRows(records,"major",sort);
+function element(tag,text,className){
+  const node=document.createElement(tag);
+  if(text!=null) node.textContent=text;
+  if(className) node.className=className;
+  return node;
+}
+
+function renderGroup(records,sort){
+  const byUniversity=state.view==="university";
+  const sorted=sortRows(records,state.view,sort);
   const first=sorted[0];
-  const major=first.major;
-  const median1=median(sorted.map(r=>r.salary?.earnings_1yr));
-  const median4=median(sorted.map(r=>r.salary?.earnings_4yr));
-  const medianTuition=median(sorted.map(r=>r.tuition?.tuition));
-  const rows=sorted.map(r=>`<tr><td>${r.university.name}<br><small>${r.university.city}, ${r.university.state}</small></td><td class="metric">${currency(r.salary?.earnings_1yr)}</td><td class="metric">${currency(r.salary?.earnings_4yr)}</td><td class="metric">${currency(r.tuition?.tuition)}</td><td class="metric">${acceptance(r)}</td></tr>`).join("");
-  return `<details class="result-card"><summary><div class="result-main"><strong>${major.name}</strong><span>Bachelor's field of study</span></div><div class="result-stats"><span><small>Universities</small><b>${sorted.length}</b></span><span><small>Median 1-year earnings</small><b>${currency(median1)}</b></span><span><small>Median 4-year earnings</small><b>${currency(median4)}</b></span><span><small>Median in-state tuition</small><b>${currency(medianTuition)}</b></span></div><span class="expand-label">View universities</span></summary><div class="result-table-wrap"><table class="result-table wide"><thead><tr><th>University</th><th>1-year median earnings</th><th>4-year median earnings</th><th>In-state tuition</th><th>Acceptance rate</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
+  const school=first.university;
+  const card=element("details",null,"result-card");
+  const summary=element("summary");
+  const main=element("div",null,"result-main");
+  main.append(element("strong",byUniversity?school.name:first.major.name),
+    element("span",byUniversity?`${school.city}, ${school.state} · ${school.type}`:"Bachelor's field of study"));
+  const median1=currency(median(sorted.map(r=>r.salary?.earnings_1yr)));
+  const stats=byUniversity ? [
+    ["Bachelor's programs",sorted.length],["Median across bachelor's programs",median1],
+    ["In-state tuition",currency(first.tuition?.tuition)],["Acceptance rate",acceptance(first)]
+  ] : [
+    ["Universities",sorted.length],["Median 1-year earnings",median1],
+    ["Median 4-year earnings",currency(median(sorted.map(r=>r.salary?.earnings_4yr)))],
+    ["Median in-state tuition",currency(median(sorted.map(r=>r.tuition?.tuition)))]
+  ];
+  const statList=element("div",null,"result-stats");
+  for(const [label,value] of stats){
+    const stat=element("span");
+    stat.append(element("small",label),element("b",value));
+    statList.append(stat);
+  }
+  summary.append(main,statList,element("span",byUniversity?"View majors":"View universities","expand-label"));
+
+  const wrap=element("div",null,"result-table-wrap");
+  const table=element("table",null,byUniversity?"result-table":"result-table wide");
+  const header=table.createTHead().insertRow();
+  const labels=[byUniversity?"Major":"University","1-year median earnings","4-year median earnings"];
+  if(!byUniversity) labels.push("In-state tuition","Acceptance rate");
+  for(const label of labels) header.append(element("th",label));
+  const body=table.createTBody();
+  for(const record of sorted){
+    const row=body.insertRow();
+    const name=row.insertCell();
+    name.textContent=byUniversity?record.major.name:record.university.name;
+    if(!byUniversity) name.append(element("br"),element("small",`${record.university.city}, ${record.university.state}`));
+    const values=[currency(record.salary?.earnings_1yr),currency(record.salary?.earnings_4yr)];
+    if(!byUniversity) values.push(currency(record.tuition?.tuition),acceptance(record));
+    for(const value of values) row.append(element("td",value,"metric"));
+  }
+  wrap.append(table);
+  card.append(summary,wrap);
+  return card;
 }
 
 function updateViewLabels(){
@@ -143,7 +180,7 @@ function render(records){
   el("programCount").textContent=records.length;
   el("medianSalary").textContent=currency(median(records.map(r=>r.salary?.earnings_1yr)));
   el("emptyState").hidden=records.length>0;
-  el("browseGroups").innerHTML=sortedGroups.map(group=>state.view==="university"?renderUniversityGroup(group,sort):renderMajorGroup(group,sort)).join("");
+  el("browseGroups").replaceChildren(...sortedGroups.map(group=>renderGroup(group,sort)));
   updateViewLabels();
 }
 
