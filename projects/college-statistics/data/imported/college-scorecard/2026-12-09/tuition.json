@@ -1,0 +1,2002 @@
+[
+  {
+    "university_id": "us-ipeds-100858",
+    "tuition": 13318,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-100858",
+    "tuition": 36022,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110422",
+    "tuition": 15039,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110422",
+    "tuition": 37005,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110583",
+    "tuition": 8338,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110583",
+    "tuition": 21658,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110635",
+    "tuition": 17198,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110635",
+    "tuition": 54800,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110644",
+    "tuition": 17346,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110644",
+    "tuition": 54948,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110653",
+    "tuition": 16235,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110653",
+    "tuition": 53837,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110662",
+    "tuition": 15729,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110662",
+    "tuition": 53331,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110680",
+    "tuition": 17337,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110680",
+    "tuition": 54939,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-110705",
+    "tuition": 16989,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-110705",
+    "tuition": 54591,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-117946",
+    "tuition": 65857,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-117946",
+    "tuition": 65857,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-122409",
+    "tuition": 9180,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-122409",
+    "tuition": 25500,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-122931",
+    "tuition": 63513,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-122931",
+    "tuition": 63513,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-123961",
+    "tuition": 75162,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-123961",
+    "tuition": 75162,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-128328",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-129242",
+    "tuition": 60810,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-129242",
+    "tuition": 60810,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-130697",
+    "tuition": 73128,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-130697",
+    "tuition": 73128,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-130794",
+    "tuition": 69900,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-130794",
+    "tuition": 69900,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-130934",
+    "tuition": 11214,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-130934",
+    "tuition": 21204,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-131469",
+    "tuition": 70170,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-131469",
+    "tuition": 70170,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-131496",
+    "tuition": 71338,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-131496",
+    "tuition": 71338,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-131520",
+    "tuition": 38936,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-131520",
+    "tuition": 38936,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-132903",
+    "tuition": 6368,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-132903",
+    "tuition": 24076,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-133650",
+    "tuition": 5785,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-133650",
+    "tuition": 17734,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-134097",
+    "tuition": 5656,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-134097",
+    "tuition": 20116,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-134130",
+    "tuition": 6381,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-134130",
+    "tuition": 30886,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-135726",
+    "tuition": 65430,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-135726",
+    "tuition": 65430,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-137351",
+    "tuition": 6410,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-137351",
+    "tuition": 18416,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-137847",
+    "tuition": 35744,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-137847",
+    "tuition": 35744,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-139658",
+    "tuition": 68056,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-139658",
+    "tuition": 68056,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-139755",
+    "tuition": 12008,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-139755",
+    "tuition": 35092,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-139959",
+    "tuition": 11492,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-139959",
+    "tuition": 32336,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-141060",
+    "tuition": 32470,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-141060",
+    "tuition": 32470,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-141334",
+    "tuition": 6088,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-141334",
+    "tuition": 18136,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-144050",
+    "tuition": 73962,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-144050",
+    "tuition": 73962,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-145637",
+    "tuition": 16354,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-145637",
+    "tuition": 36706,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-147767",
+    "tuition": 70589,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-147767",
+    "tuition": 70589,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-152080",
+    "tuition": 67607,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-152080",
+    "tuition": 67607,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-159009",
+    "tuition": 7783,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-159009",
+    "tuition": 16795,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-160621",
+    "tuition": 9958,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-160621",
+    "tuition": 17308,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "tuition": 71998,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-160755",
+    "tuition": 71998,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-162928",
+    "tuition": 67170,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-162928",
+    "tuition": 67170,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-163286",
+    "tuition": 12290,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-163286",
+    "tuition": 42053,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-164155",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-164155",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-164739",
+    "tuition": 63390,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-164739",
+    "tuition": 63390,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-164748",
+    "tuition": 54000,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-164748",
+    "tuition": 54000,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-164924",
+    "tuition": 73508,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-164924",
+    "tuition": 73508,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-164988",
+    "tuition": 71372,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-164988",
+    "tuition": 71372,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-165015",
+    "tuition": 70957,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-165015",
+    "tuition": 70957,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-165662",
+    "tuition": 59044,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-165662",
+    "tuition": 59044,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-166027",
+    "tuition": 64796,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-166027",
+    "tuition": 64796,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-166124",
+    "tuition": 68090,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-166124",
+    "tuition": 68090,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-166683",
+    "tuition": 64730,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-166683",
+    "tuition": 64730,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-167358",
+    "tuition": 69289,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-167358",
+    "tuition": 69289,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-168148",
+    "tuition": 73616,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-168148",
+    "tuition": 73616,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-170976",
+    "tuition": 18346,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-170976",
+    "tuition": 63962,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-174844",
+    "tuition": 62700,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-174844",
+    "tuition": 62700,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-179867",
+    "tuition": 69594,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-179867",
+    "tuition": 69594,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-182670",
+    "tuition": 71525,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-182670",
+    "tuition": 71525,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-186131",
+    "tuition": 65510,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-186131",
+    "tuition": 65510,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-186867",
+    "tuition": 65606,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-186867",
+    "tuition": 65606,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-189097",
+    "tuition": 73033,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-189097",
+    "tuition": 73033,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-190099",
+    "tuition": 73646,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-190099",
+    "tuition": 73646,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-190150",
+    "tuition": 74180,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-190150",
+    "tuition": 74180,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-190415",
+    "tuition": 72270,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-190415",
+    "tuition": 72270,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-190512",
+    "tuition": 7462,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-190512",
+    "tuition": 15412,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-193900",
+    "tuition": 65622,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-193900",
+    "tuition": 65622,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-195030",
+    "tuition": 70306,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-195030",
+    "tuition": 70306,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-196079",
+    "tuition": 10567,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-196079",
+    "tuition": 32467,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-196097",
+    "tuition": 10931,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-196097",
+    "tuition": 34911,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-196413",
+    "tuition": 68429,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-196413",
+    "tuition": 68429,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-197036",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-197036",
+    "tuition": 0,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-198419",
+    "tuition": 72795,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-198419",
+    "tuition": 72795,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-199102",
+    "tuition": 6813,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-199102",
+    "tuition": 20873,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-199120",
+    "tuition": 9095,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-199120",
+    "tuition": 45228,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-199193",
+    "tuition": 8815,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-199193",
+    "tuition": 33780,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-199847",
+    "tuition": 70332,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-199847",
+    "tuition": 70332,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-201645",
+    "tuition": 69270,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-201645",
+    "tuition": 69270,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-211291",
+    "tuition": 70576,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-211291",
+    "tuition": 70576,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "tuition": 68776,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-211440",
+    "tuition": 68776,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-213543",
+    "tuition": 67920,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-213543",
+    "tuition": 67920,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-215062",
+    "tuition": 71236,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-215062",
+    "tuition": 71236,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-216597",
+    "tuition": 70826,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-216597",
+    "tuition": 70826,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-217156",
+    "tuition": 74650,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-217156",
+    "tuition": 74650,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-217402",
+    "tuition": 65960,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-217402",
+    "tuition": 65960,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-217882",
+    "tuition": 15854,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-217882",
+    "tuition": 42378,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-221759",
+    "tuition": 13812,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-221759",
+    "tuition": 33256,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-221999",
+    "tuition": 71226,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-221999",
+    "tuition": 71226,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-223232",
+    "tuition": 63620,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-223232",
+    "tuition": 63620,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-226152",
+    "tuition": 7893,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-226152",
+    "tuition": 19334,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-227757",
+    "tuition": 67857,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-227757",
+    "tuition": 67857,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-228778",
+    "tuition": 11656,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-228778",
+    "tuition": 44816,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-228875",
+    "tuition": 63590,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-228875",
+    "tuition": 63590,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-231624",
+    "tuition": 26456,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-231624",
+    "tuition": 52725,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-231651",
+    "tuition": 22740,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-231651",
+    "tuition": 22740,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-234076",
+    "tuition": 22431,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-234076",
+    "tuition": 61457,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-236948",
+    "tuition": 13406,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-236948",
+    "tuition": 44640,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-240444",
+    "tuition": 12166,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-240444",
+    "tuition": 44191,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-242705",
+    "tuition": 5780,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-242705",
+    "tuition": 5780,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-243744",
+    "tuition": 68544,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-243744",
+    "tuition": 68544,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  },
+  {
+    "university_id": "us-ipeds-243780",
+    "tuition": 9992,
+    "currency": "USD",
+    "residency": "in_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.in_state"
+  },
+  {
+    "university_id": "us-ipeds-243780",
+    "tuition": 28794,
+    "currency": "USD",
+    "residency": "out_of_state",
+    "source": "College Scorecard",
+    "year": null,
+    "source_release": "latest",
+    "source_field": "latest.cost.tuition.out_of_state"
+  }
+]
