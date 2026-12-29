@@ -1,159 +1,159 @@
 {
-  "updated": "Verified refresh Dec 22, 2026 — results and standings through Dec 20–21 for four leagues; Ligue 1 unchanged through Dec 13 (winter break). Player leaders refreshed Dec 20–22 for four leagues; Ligue 1 retains Dec 15 snapshot (conflicting assist totals). Kickoff times and individual match scorers omitted.",
+  "updated": "Verified refresh Dec 29, 2026 — Premier League results and standings through Dec 27, player leaders Dec 28. La Liga, Serie A, Bundesliga and Ligue 1 on winter break; prior results and standings retained. Bundesliga and Ligue 1 assist totals corrected to official league figures, player leaders checked Dec 28–29. La Liga and Serie A player snapshots retained. Kickoff times and individual match scorers omitted.",
   "leagues": [
     {
       "id": "premier-league",
       "name": "Premier League",
       "country": "England",
-      "resultsUpdatedThrough": "2026-12-21",
-      "completedMatchCount": 160,
-      "leadersUpdatedThrough": "2026-12-22",
-      "source": "Ahram matchweek 16; official Premier League final matchweek table https://www.premierleague.com/en/matchweek/2026_16/blog; W/D/L cross-check https://timelinefootball.com/epl/2026-27/table/. Player scoring cross-check Ahram match reports and SonicGoal https://sonicgoal.com/en/league/premier-league/top-scorers; assists https://timelinefootball.com/epl/2026-27/players/assists/ (160 matches), cross-checked ScoreZone.",
-      "sourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586121",
+      "resultsUpdatedThrough": "2026-12-27",
+      "completedMatchCount": 170,
+      "leadersUpdatedThrough": "2026-12-28",
+      "source": "Official Premier League matchweek 17 final results and pre-matchweek 18 table (Dec 29); scores and dates cross-checked Ahram https://english.ahram.org.eg/NewsContent/6/55/586624/Sports/World/English-Premier-League-results-amp%3B-scorers-Matchd.aspx and W/D/L https://www.razonysaber.com/en/2026/premier-league/standings-premier-2026-27-17/. Player leaders Timeline Football (170 completed matches, Dec 28) cross-checked Premier League Stats Centre https://www.premierleague.com/en/stats?cl=314&se=44 and full assist ties https://eplnews.com/premier-league-assists/.",
+      "sourceUrl": "https://www.premierleague.com/en/matchweek/2026_18/blog",
       "results": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-27",
           "time": "",
-          "home": "Chelsea",
-          "away": "Aston Villa",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "homeScore": 1,
+          "awayScore": 1,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "",
+          "home": "Man United",
+          "away": "Nottingham",
+          "homeScore": 2,
+          "awayScore": 0,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-27",
+          "time": "",
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "homeScore": 1,
+          "awayScore": 3,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Newcastle",
+          "away": "Man City",
+          "homeScore": 1,
+          "awayScore": 2,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Hull City",
+          "away": "Liverpool",
+          "homeScore": 1,
+          "awayScore": 1,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Tottenham",
+          "away": "Bournemouth",
+          "homeScore": 1,
+          "awayScore": 0,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Ipswich Town",
+          "away": "Brentford",
+          "homeScore": 0,
+          "awayScore": 0,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Fulham",
+          "away": "Brighton Hove",
+          "homeScore": 0,
+          "awayScore": 4,
+          "scorers": []
+        },
+        {
+          "date": "2026-12-26",
+          "time": "",
+          "home": "Everton",
+          "away": "Sunderland",
           "homeScore": 0,
           "awayScore": 2,
           "scorers": []
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-26",
           "time": "",
-          "home": "Arsenal",
-          "away": "Man United",
-          "homeScore": 3,
-          "awayScore": 2,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "",
-          "home": "Sunderland",
-          "away": "Crystal Palace",
+          "home": "Aston Villa",
+          "away": "Leeds United",
           "homeScore": 2,
-          "awayScore": 2,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "",
-          "home": "Nottingham",
-          "away": "Everton",
-          "homeScore": 2,
-          "awayScore": 1,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-20",
-          "time": "",
-          "home": "Brighton Hove",
-          "away": "Ipswich Town",
-          "homeScore": 4,
           "awayScore": 0,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "",
-          "home": "Liverpool",
-          "away": "Tottenham",
-          "homeScore": 2,
-          "awayScore": 1,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "",
-          "home": "Man City",
-          "away": "Hull City",
-          "homeScore": 2,
-          "awayScore": 1,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "",
-          "home": "Leeds United",
-          "away": "Fulham",
-          "homeScore": 3,
-          "awayScore": 0,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "",
-          "home": "Bournemouth",
-          "away": "Coventry City",
-          "homeScore": 1,
-          "awayScore": 1,
-          "scorers": []
-        },
-        {
-          "date": "2026-12-19",
-          "time": "",
-          "home": "Brentford",
-          "away": "Newcastle",
-          "homeScore": 1,
-          "awayScore": 4,
           "scorers": []
         }
       ],
       "standings": [
         {
           "team": "Arsenal",
-          "p": 16,
+          "p": 17,
           "w": 11,
-          "d": 4,
+          "d": 5,
           "l": 1,
           "gd": 14,
-          "pts": 37
+          "pts": 38
         },
         {
           "team": "Man City",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 4,
           "l": 3,
-          "gd": 11,
-          "pts": 31
+          "gd": 12,
+          "pts": 34
         },
         {
           "team": "Brighton Hove",
-          "p": 16,
-          "w": 9,
+          "p": 17,
+          "w": 10,
           "d": 3,
           "l": 4,
-          "gd": 21,
-          "pts": 30
+          "gd": 25,
+          "pts": 33
         },
         {
           "team": "Liverpool",
-          "p": 16,
+          "p": 17,
           "w": 8,
-          "d": 5,
-          "l": 3,
-          "gd": 7,
-          "pts": 29
-        },
-        {
-          "team": "Leeds United",
-          "p": 16,
-          "w": 7,
           "d": 6,
           "l": 3,
-          "gd": 10,
-          "pts": 27
+          "gd": 7,
+          "pts": 30
+        },
+        {
+          "team": "Aston Villa",
+          "p": 17,
+          "w": 7,
+          "d": 7,
+          "l": 3,
+          "gd": 8,
+          "pts": 28
         }
       ],
       "scorers": [
         {
           "player": "Erling Haaland",
           "team": "Manchester City",
-          "goals": 15
+          "goals": 16
         },
         {
           "player": "Dominic Calvert-Lewin",
@@ -163,14 +163,14 @@
         {
           "player": "Nicolas Jackson",
           "team": "Aston Villa",
-          "goals": 9
+          "goals": 10
         }
       ],
       "assists": [
         {
           "player": "Johan Manzambi",
           "team": "Aston Villa",
-          "assists": 7
+          "assists": 8
         },
         {
           "player": "Florian Wirtz",
@@ -183,13 +183,18 @@
           "assists": 6
         },
         {
-          "player": "Evanilson",
-          "team": "AFC Bournemouth",
-          "assists": 5
-        },
-        {
           "player": "Maxim De Cuyper",
           "team": "Brighton & Hove Albion",
+          "assists": 6
+        },
+        {
+          "player": "Joško Gvardiol",
+          "team": "Manchester City",
+          "assists": 6
+        },
+        {
+          "player": "Evanilson",
+          "team": "AFC Bournemouth",
           "assists": 5
         },
         {
@@ -203,11 +208,6 @@
           "assists": 5
         },
         {
-          "player": "Joško Gvardiol",
-          "team": "Manchester City",
-          "assists": 5
-        },
-        {
           "player": "Bradley Barcola",
           "team": "Liverpool",
           "assists": 5
@@ -215,6 +215,11 @@
         {
           "player": "Ben White",
           "team": "Arsenal",
+          "assists": 5
+        },
+        {
+          "player": "Bruno Fernandes",
+          "team": "Manchester United",
           "assists": 5
         }
       ],
@@ -609,8 +614,8 @@
       "country": "Germany",
       "resultsUpdatedThrough": "2026-12-20",
       "completedMatchCount": 126,
-      "leadersUpdatedThrough": "2026-12-22",
-      "source": "DFB Datencenter matchday 14; official Bundesliga matchday highlights and results, previous match from DFB matchday 13. Player leaders SonicGoal (126 matches), scorer cross-check EuroStandings https://www.eurostandings.com/bundesliga/top-scorers and assists cross-check All Football https://m.dongqiudi.com/en/top-scorers/27622.",
+      "leadersUpdatedThrough": "2026-12-29",
+      "source": "DFB Datencenter matchday 14; official Bundesliga matchday highlights and results, previous match from DFB matchday 13. Player leaders: official Bundesliga 2026/27 stats verified Dec 29 during winter break; https://www.bundesliga.com/en/bundesliga/stats/players/assists. Official figures replace prior SonicGoal provider totals (Kane 8 → 7, Grüll 7 → 6); goals unchanged. Other providers count assists differently.",
       "sourceUrl": "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/14",
       "results": [
         {
@@ -777,12 +782,12 @@
         {
           "player": "Harry Kane",
           "team": "Bayern München",
-          "assists": 8
+          "assists": 7
         },
         {
           "player": "Marco Grüll",
           "team": "Werder Bremen",
-          "assists": 7
+          "assists": 6
         },
         {
           "player": "Fabian Rieder",
@@ -790,7 +795,7 @@
           "assists": 6
         }
       ],
-      "leadersSourceUrl": "https://sonicgoal.com/en/league/bundesliga/stats"
+      "leadersSourceUrl": "https://www.bundesliga.com/en/bundesliga/stats/players/"
     },
     {
       "id": "ligue-1",
@@ -798,8 +803,8 @@
       "country": "France",
       "resultsUpdatedThrough": "2026-12-13",
       "completedMatchCount": 126,
-      "leadersUpdatedThrough": "2026-12-15",
-      "source": "Sport News Africa standings; PSG official matchday 14 results https://www.psg.fr/en/content/ligue-1-matchday-14-results-paris-saint-germain-paris-fc-20262027; cross-checked AS and HornFootball",
+      "leadersUpdatedThrough": "2026-12-28",
+      "source": "Sport News Africa standings; PSG official matchday 14 results https://www.psg.fr/en/content/ligue-1-matchday-14-results-paris-saint-germain-paris-fc-20262027; cross-checked AS and HornFootball. Player leaders reverified Dec 28 (126 matches, no new games): PythiaFootball and official Ligue 1 matchday 14 report https://ligue1.com/fr/articles/l1_article_6196-j14-les-stats-marquantes-l1-2627 confirms Thauvin has 9 league assists, correcting prior Forepitch total of 10; cross-checked https://tactix.football/top-assists/ligue-1-france.",
       "sourceUrl": "https://sportnewsafrica.com/en/fixtures/ligue-1/table/",
       "results": [
         {
@@ -966,7 +971,7 @@
         {
           "player": "Florian Thauvin",
           "team": "Lens",
-          "assists": 10
+          "assists": 9
         },
         {
           "player": "Cristian Cásseres",
@@ -984,7 +989,7 @@
           "assists": 5
         }
       ],
-      "leadersSourceUrl": "https://forepitch.com/football/ligue-1/players/"
+      "leadersSourceUrl": "https://pythiafootball.com/ligue-1-top-scorers/"
     }
   ]
 }
