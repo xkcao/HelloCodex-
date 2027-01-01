@@ -9,21 +9,21 @@
     "web": "https://www.stevenspass.com/",
     "report": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report.aspx",
     "status": "Open",
-    "note": "Official conditions page consulted; indexed snow measurements are Dec 30. Dec 31 resort-supplied OnTheSnow reports 14/14 lifts and 49/49 trails, 84 in mid-mountain depth and 3 in observed 24h snow. OpenSnow's Dec 31 4am report agrees on lifts and snow but lists 48/49 trails; Refill corroborates 84 in and 3 in at 4am. NWAC Brooks station at 4am measured 84 in and 3 in on its board before reset. Use the explicitly dated resort-supplied OnTheSnow inventory; the one-trail difference is unresolved and counts are reported availability, not independently confirmed spinning before the 9am start.",
+    "note": "Official weather page consulted; retrieved page lacks dated numerical observations. Jan 1 resort-supplied OnTheSnow and OpenSnow's 5:52am report agree: 14/14 lifts, 48/49 trails, 81 in mid-mountain depth and 0 in observed 24h snow. Refill corroborates the same snow report; NWAC Brooks Chair measured 81 in depth and 0 in snow at 4am. Counts describe reported open availability, not independently verified spinning before opening.",
     "source": "https://www.onthesnow.com/washington/stevens-pass-resort/skireport",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "road": "https://wsdot.com/travel/real-time/mountainpasses/10",
     "roadLabel": "US-2 pass",
     "cam": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://www.onthesnow.com/washington/stevens-pass-resort/skireport",
       "lifts": 14,
-      "trails": 49,
-      "baseIn": 84,
-      "snow24In": 3,
-      "location": "Resort-reported mid-mountain depth; exact 24h stake elevation unspecified. OpenSnow Dec 31 4am corroborates 84/3 (https://opensnow.com/location/stevenspass/snow-report); NWAC Brooks Chair station 4,800 ft measured 84/3 at 4am PST (https://nwac.us/weather/stations/stevens-pass-brooks)."
+      "trails": 48,
+      "baseIn": 81,
+      "snow24In": 0,
+      "location": "Resort-reported mid-mountain depth; exact 24h stake elevation unspecified. OpenSnow (https://opensnow.com/location/stevenspass/snow-report) and Refill (https://refill.ski/resorts/stevens-pass) corroborate snow; NWAC Brooks Chair 4,800 ft measured 81/0 at 4am PST (https://nwac.us/weather/stations/stevens-pass-brooks)."
     }
   },
   {
@@ -36,21 +36,21 @@
     "web": "https://www.summitatsnoqualmie.com/",
     "report": "https://www.summitatsnoqualmie.com/mountain-report",
     "status": "Limited operations",
-    "note": "Official report consulted; most recent indexed daily report is Dec 30, documenting new Alpental terrain, not today's numbers. Dec 31 resort-supplied OnTheSnow reports 10/19 lifts, 50/78 trails, 49 in base depth and 1 in observed 24h snow. Dec 31 6:26am OpenSnow Summit West and Central entries agree on 49/1 and both report 5/8 lifts and 19/19 trails in their smaller inventory; do not sum these duplicate entries. NWAC Snoqualmie Pass at 5am measured 43 in and 1 in on its board before reset. Counts are reported open availability, not independently confirmed spinning before opening.",
+    "note": "Official mountain report's indexed lift and trail counts are from Dec 31 afternoon, not Jan 1. Jan 1 resort-supplied OnTheSnow reports 13/19 lifts and 76/78 trails, 47 in base depth and 0 in observed 24h snow. OpenSnow Summit West and Central report identical 47/0 and smaller 4/8 lift and 19/19 trail inventories at 8:04am; do not sum these duplicate entries. NWAC pass station measured 42 in depth and 0 in snow at 5am. Counts represent reported open availability, not independently confirmed spinning before 9am.",
     "source": "https://www.onthesnow.com/washington/the-summit-at-snoqualmie/skireport",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "road": "https://wsdot.com/travel/real-time/mountainpasses/Snoqualmie",
     "roadLabel": "I-90 pass",
     "cam": "https://www.summitatsnoqualmie.com/mountain-report",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://www.onthesnow.com/washington/the-summit-at-snoqualmie/skireport",
-      "lifts": 10,
-      "trails": 50,
-      "baseIn": 49,
-      "snow24In": 1,
-      "location": "Resort-reported base depth; exact station elevation unspecified. OpenSnow Summit West corroborates 49 in and 1 in (https://opensnow.com/location/summitatsnoqualmiewest/snow-report); NWAC pass station 3,010 ft measured 43/1 at 5am PST (https://nwac.us/weather/stations/snoqualmie-pass)."
+      "lifts": 13,
+      "trails": 76,
+      "baseIn": 47,
+      "snow24In": 0,
+      "location": "Resort-reported base depth; exact snow stake elevation unspecified. OpenSnow Summit West corroborates 47/0 (https://opensnow.com/location/summitatsnoqualmiewest/snow-report); NWAC Snoqualmie Pass 3,010 ft measured 42/0 at 5am PST (https://nwac.us/weather/stations/snoqualmie-pass)."
     }
   },
   {
@@ -63,22 +63,21 @@
     "web": "https://www.missionridge.com/",
     "report": "https://www.missionridge.com/weather-updates/",
     "status": "Open",
-    "note": "Official Dec 31 6:30am report confirms 5 in Upper Basin snowfall in 24h, 12 in in 48h, and all seven lifts listed open for the planned 9am–9pm operating day. Full-day tickets sold out; late-arrival and night tickets remain available. Dec 31 resort-supplied OnTheSnow reports 6/7 lifts and 48/55 trails, 24 in base, 39 in mid-mountain, 46 in summit depth and 5 in observed 24h snow. Use the conservative reported 6 rather than assuming all seven scheduled lifts actually run. OpenSnow's 7 lifts/51 trails and SkiCentral's 50 trails are Dec 30, not today's counts. NWAC Mid-Mountain at 5am measured 39 in depth and 4 in on its separate board. Actual spinning before opening not independently verified.",
-    "source": "https://www.missionridge.com/news/12-31-26-conditions-report/",
-    "checked": "2026-12-31",
+    "note": "Official Jan 1 6:30am report says no measurable overnight snow, six lifts scheduled in the narrative and seven listed in the operations table; skiing scheduled 9am–9pm. Jan 1 resort-supplied OnTheSnow reports 6/7 lifts, 48/55 trails, 24 in base depth and 0 in observed 24h snow. Use reported open counts rather than scheduled seven; OpenSnow's 53/55 trails and 6 lifts are Dec 31. NWAC Mid-Mountain measured 38 in depth and 0 in snow at 5am. Actual spinning before opening not independently confirmed.",
+    "source": "https://www.missionridge.com/news/1-1-27-conditions-report/",
+    "checked": "2027-01-01",
     "road": "https://wsdot.com/travel/real-time/mountain-pass-reports",
     "roadLabel": "WA mountain passes",
     "cam": "https://www.missionridge.com/mission-ridge-app/",
     "camLabel": "Webcams (resort app)",
     "metrics": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://www.onthesnow.com/washington/mission-ridge/skireport",
       "lifts": 6,
       "trails": 48,
       "baseIn": 24,
-      "snow24In": 5,
-      "location": "Resort base area 24 in, mid-mountain 39 in, summit 46 in. Official Upper Basin measured 5 in observed 24h snowfall. NWAC Mid-Mountain 5,160 ft at 5am measured 39 in depth and 4 in on its own board (https://nwac.us/weather/stations/mission-ridge).",
-      "snowSource": "https://www.missionridge.com/news/12-31-26-conditions-report/"
+      "snow24In": 0,
+      "location": "Resort base area 24 in, mid-mountain 38 in, summit 45 in; exact 24h stake location unspecified. NWAC Mid-Mountain 5,160 ft measured 38/0 at 5am PST (https://nwac.us/weather/stations/mission-ridge)."
     }
   },
   {
@@ -91,21 +90,21 @@
     "web": "https://www.whistlerblackcomb.com/",
     "report": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
     "status": "Open",
-    "note": "Official Dec 31 4:30am PST snow report measures 217 cm depth and 11 cm observed 24h snow (9 cm in 12h). Same-day OpenSnow timed report lists 36/37 lifts and 265/305 trails, 85 in depth and 4 in snow; OnTheSnow reports 24/26 lifts and 262/295 trails in a narrower inventory, 85 in summit depth and 4 in new snow. Refill's same-time feed also reports 85 in and 4 in. Use OpenSnow's wider inventory for continuity and precise official cm measurements converted to inches; counts are reported availability, not independently confirmed live spinning.",
+    "note": "Official Jan 1 4:47am PST snow report measures 218 cm depth and 8 cm observed 24h snow (7 cm in 12h). Same-day OpenSnow reports 36/37 lifts and 265/305 trails, 86 in depth and 3 in snow. OnTheSnow lists 24/26 lifts and 262/295 trails in a narrower inventory, with 86 in summit depth and 3 in snow; Refill corroborates the rounded snowfall. Use OpenSnow's wider inventory for continuity and official measured centimeters converted to inches. Counts are reported availability, not independently confirmed live spinning.",
     "source": "https://opensnow.com/location/cawhistler/snow-report",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "road": "https://www.drivebc.ca/delays",
     "roadLabel": "BC highway delays",
     "cam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://opensnow.com/location/cawhistler/snow-report",
       "lifts": 36,
       "trails": 265,
-      "baseIn": 85.4,
-      "snow24In": 4.3,
-      "location": "Official Dec 31 4:30am PST 217 cm reported depth and 11 cm observed 24h snow, converted to inches. Exact stake elevation unspecified; OnTheSnow labels depth summit.",
+      "baseIn": 85.8,
+      "snow24In": 3.1,
+      "location": "Official Jan 1 4:47am PST reported depth 218 cm and observed 24h snowfall 8 cm, converted to inches; exact stake elevation unspecified, OnTheSnow labels depth summit.",
       "snowSource": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
     },
     "snowReport": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
@@ -120,21 +119,21 @@
     "web": "https://www.crystalmountainresort.com/",
     "report": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
     "status": "Open",
-    "note": "Official conditions page consulted; numeric data not exposed in retrieved page. Dec 31 resort-supplied OnTheSnow reports 11/11 lifts, 84/85 trails, 59 in base, 86 in mid-mountain, 81 in summit depth and 4 in observed 24h snow; Dec 31 7:11am OpenSnow corroborates lifts, trails, mid-mountain depth and 24h snow. Resort narrative mentions trace overnight snow and all terrain open yesterday; that is a different interval/day, not today's 24h snowfall or open trail count. Stoke's 11/11 and 86/86 report dates to Dec 30 10:44pm. NWAC base station at 7am measures 59 in and 4 in snow. Counts are reported availability, not independently confirmed spinning before holiday opening.",
+    "note": "Official page consulted; indexed numerical block (59 in base and 4 in 24h) accompanies the Dec 31 narrative. Jan 1 resort-supplied OnTheSnow report and 7am resort narrative are newer: 11/11 lifts, 84/85 trails, 56 in base depth, 84 in mid-mountain depth, 79 in summit depth, and 1 in observed 24h snow. Jan 1 5:07am OpenSnow corroborates lift/trail counts, mid-mountain depth and 24h snowfall. NWAC Crystal Base measured 56 in and 0 in on its separate board at 7am; the resort narrative describes trace overnight snow, a different interval from 24h. Use the dated resort report; counts are reported availability, not independent live confirmation.",
     "source": "https://www.onthesnow.com/washington/crystal-mountain-wa/skireport",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "road": "https://wsdot.com/travel/real-time/mountain-pass-reports/road/410",
     "roadLabel": "SR-410 conditions",
     "cam": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
     "camLabel": "Webcams",
     "metrics": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://www.onthesnow.com/washington/crystal-mountain-wa/skireport",
       "lifts": 11,
       "trails": 84,
-      "baseIn": 59,
-      "snow24In": 4,
-      "location": "Resort-reported base area 59 in, mid-mountain 86 in, summit 81 in; exact 24h stake elevation unspecified. NWAC Crystal Base 4,540 ft at 7am measured 59 in and 4 in snow (https://nwac.us/weather/stations/crystal-mt-ski-area)."
+      "baseIn": 56,
+      "snow24In": 1,
+      "location": "Resort base area 56 in, mid-mountain 84 in, summit 79 in; exact 24h stake elevation unspecified. OpenSnow (https://opensnow.com/location/crystalmountain/snow-report) corroborates mid-mountain depth and 24h snow; NWAC Crystal Base 4,540 ft measured 56/0 at 7am PST (https://nwac.us/weather/stations/crystal-mt-ski-area)."
     }
   }
 ]
